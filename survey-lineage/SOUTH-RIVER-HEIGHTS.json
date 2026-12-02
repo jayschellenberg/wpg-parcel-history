@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "layer": "survey",
+  "key_field": "id",
+  "neighbourhood": "South River Heights",
+  "slug": "SOUTH-RIVER-HEIGHTS",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 7217,
+          "survey_id": "403107"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 3649,
+          "survey_id": "659986"
+        },
+        {
+          "area_sqft": 3568,
+          "survey_id": "659987"
+        }
+      ],
+      "confidence": 0.51
+    }
+  ],
+  "by_survey_id": {
+    "659986": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "403107"
+        }
+      ]
+    },
+    "659987": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "403107"
+        }
+      ]
+    },
+    "403107": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659986"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659987"
+        }
+      ]
+    }
+  }
+}

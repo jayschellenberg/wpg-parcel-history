@@ -4,14 +4,14 @@
   "key_field": "roll_number",
   "neighbourhood": "Central St. Boniface",
   "slug": "CENTRAL-ST-BONIFACE",
-  "snapshots": ["2023-11-13", "2025-02-26", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
       "type": "consolidation",
       "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "to_snapshot": "2024-03-15",
       "from": [
         {
           "area_sqft": 3985,
@@ -33,7 +33,7 @@
     {
       "type": "consolidation",
       "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "to_snapshot": "2024-03-15",
       "from": [
         {
           "area_sqft": 6143,
@@ -103,33 +103,11 @@
         }
       ],
       "confidence": 1
-    },
-    {
-      "type": "consolidation",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
-      "from": [
-        {
-          "area_sqft": 5020,
-          "roll": "06075025000"
-        },
-        {
-          "area_sqft": 3060,
-          "roll": "06075026000"
-        }
-      ],
-      "to": [
-        {
-          "area_sqft": 8080,
-          "roll": "06093480775"
-        }
-      ],
-      "confidence": 1
     }
   ],
   "by_roll": {
     "06093477910": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-03-15",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": [
@@ -150,7 +128,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093477910"
         }
       ]
@@ -162,13 +140,13 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093477910"
         }
       ]
     },
     "06093478375": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-03-15",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": [
@@ -241,7 +219,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -253,7 +231,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -265,7 +243,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -277,7 +255,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -289,7 +267,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -301,7 +279,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -313,7 +291,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -325,7 +303,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -337,7 +315,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -349,7 +327,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -361,7 +339,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -373,7 +351,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -385,7 +363,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -397,7 +375,7 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
         }
       ]
@@ -409,47 +387,8 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "06093478375"
-        }
-      ]
-    },
-    "06093480775": {
-      "snapshot": "2026-07-01",
-      "type": "consolidation",
-      "confidence": 1,
-      "predecessors": [
-        {
-          "snapshot": "2025-02-26",
-          "roll": "06075025000"
-        },
-        {
-          "snapshot": "2025-02-26",
-          "roll": "06075026000"
-        }
-      ]
-    },
-    "06075025000": {
-      "snapshot": "2025-02-26",
-      "type": "consolidation",
-      "confidence": 1,
-      "predecessors": null,
-      "successors": [
-        {
-          "snapshot": "2026-07-01",
-          "roll": "06093480775"
-        }
-      ]
-    },
-    "06075026000": {
-      "snapshot": "2025-02-26",
-      "type": "consolidation",
-      "confidence": 1,
-      "predecessors": null,
-      "successors": [
-        {
-          "snapshot": "2026-07-01",
-          "roll": "06093480775"
         }
       ]
     }

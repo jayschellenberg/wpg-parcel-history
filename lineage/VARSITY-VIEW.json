@@ -4,14 +4,14 @@
   "key_field": "roll_number",
   "neighbourhood": "Varsity View",
   "slug": "VARSITY-VIEW",
-  "snapshots": ["2023-11-13", "2025-02-26", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
       "type": "consolidation",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
+      "from_snapshot": "2025-04-23",
+      "to_snapshot": "2025-11-06",
       "from": [
         {
           "area_sqft": 10594,
@@ -33,40 +33,40 @@
   ],
   "by_roll": {
     "01009606930": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "01000630300"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "01000787000"
         }
       ]
     },
     "01000630300": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-04-23",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "01009606930"
         }
       ]
     },
     "01000787000": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-04-23",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "01009606930"
         }
       ]

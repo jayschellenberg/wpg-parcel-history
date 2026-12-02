@@ -4,8 +4,8 @@
   "key_field": "id",
   "neighbourhood": "King Edward",
   "slug": "KING-EDWARD",
-  "snapshots": ["2025-03-14", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
@@ -55,6 +55,42 @@
         }
       ],
       "confidence": 1
+    },
+    {
+      "type": "replacement",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 2600,
+          "survey_id": "640469"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 2751,
+          "survey_id": "659789"
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "type": "replacement",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 2599,
+          "survey_id": "640470"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 2448,
+          "survey_id": "659790"
+        }
+      ],
+      "confidence": 0.94
     }
   ],
   "by_survey_id": {
@@ -146,6 +182,52 @@
         {
           "snapshot": "2026-07-01",
           "survey_id": "655925"
+        }
+      ]
+    },
+    "659789": {
+      "snapshot": "2026-12-01",
+      "type": "replacement",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "640469"
+        }
+      ]
+    },
+    "640469": {
+      "snapshot": "2026-07-01",
+      "type": "replacement",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659789"
+        }
+      ]
+    },
+    "659790": {
+      "snapshot": "2026-12-01",
+      "type": "replacement",
+      "confidence": 0.94,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "640470"
+        }
+      ]
+    },
+    "640470": {
+      "snapshot": "2026-07-01",
+      "type": "replacement",
+      "confidence": 0.94,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659790"
         }
       ]
     }

@@ -4,8 +4,8 @@
   "key_field": "id",
   "neighbourhood": "River East",
   "slug": "RIVER-EAST",
-  "snapshots": ["2025-03-14", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
@@ -77,6 +77,32 @@
         }
       ],
       "confidence": 1
+    },
+    {
+      "type": "reconfiguration",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 11402,
+          "survey_id": "206071"
+        },
+        {
+          "area_sqft": 799,
+          "survey_id": "206045"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 6142,
+          "survey_id": "659545"
+        },
+        {
+          "area_sqft": 6060,
+          "survey_id": "659546"
+        }
+      ],
+      "confidence": 0.5
     }
   ],
   "by_survey_id": {
@@ -216,6 +242,68 @@
         {
           "snapshot": "2026-07-01",
           "survey_id": "657690"
+        }
+      ]
+    },
+    "659545": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.5,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "206071"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "206045"
+        }
+      ]
+    },
+    "659546": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.5,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "206071"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "206045"
+        }
+      ]
+    },
+    "206071": {
+      "snapshot": "2026-07-01",
+      "type": "reconfiguration",
+      "confidence": 0.5,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659545"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659546"
+        }
+      ]
+    },
+    "206045": {
+      "snapshot": "2026-07-01",
+      "type": "reconfiguration",
+      "confidence": 0.5,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659545"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659546"
         }
       ]
     }

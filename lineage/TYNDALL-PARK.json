@@ -4,14 +4,14 @@
   "key_field": "roll_number",
   "neighbourhood": "Tyndall Park",
   "slug": "TYNDALL-PARK",
-  "snapshots": ["2023-11-13", "2025-02-26", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 11508,
@@ -29,44 +29,165 @@
         }
       ],
       "confidence": 0.67
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
+      "from": [
+        {
+          "area_sqft": 22811,
+          "roll": "14100132385"
+        },
+        {
+          "area_sqft": 22811,
+          "roll": "14100132390"
+        },
+        {
+          "area_sqft": 22811,
+          "roll": "14100132370"
+        },
+        {
+          "area_sqft": 22811,
+          "roll": "14100132375"
+        },
+        {
+          "area_sqft": 22811,
+          "roll": "14100132380"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 22811,
+          "roll": "14100132365"
+        }
+      ],
+      "confidence": 1
     }
   ],
   "by_roll": {
     "14100132705": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.67,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "14097617000"
         }
       ]
     },
     "14100132700": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.67,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "14097617000"
         }
       ]
     },
     "14097617000": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.67,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "14100132705"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "14100132700"
+        }
+      ]
+    },
+    "14100132365": {
+      "snapshot": "2024-12-12",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2024-03-15",
+          "roll": "14100132385"
+        },
+        {
+          "snapshot": "2024-03-15",
+          "roll": "14100132390"
+        },
+        {
+          "snapshot": "2024-03-15",
+          "roll": "14100132370"
+        },
+        {
+          "snapshot": "2024-03-15",
+          "roll": "14100132375"
+        },
+        {
+          "snapshot": "2024-03-15",
+          "roll": "14100132380"
+        }
+      ]
+    },
+    "14100132385": {
+      "snapshot": "2024-03-15",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2024-12-12",
+          "roll": "14100132365"
+        }
+      ]
+    },
+    "14100132390": {
+      "snapshot": "2024-03-15",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2024-12-12",
+          "roll": "14100132365"
+        }
+      ]
+    },
+    "14100132370": {
+      "snapshot": "2024-03-15",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2024-12-12",
+          "roll": "14100132365"
+        }
+      ]
+    },
+    "14100132375": {
+      "snapshot": "2024-03-15",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2024-12-12",
+          "roll": "14100132365"
+        }
+      ]
+    },
+    "14100132380": {
+      "snapshot": "2024-03-15",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2024-12-12",
+          "roll": "14100132365"
         }
       ]
     }

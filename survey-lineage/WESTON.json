@@ -4,8 +4,8 @@
   "key_field": "id",
   "neighbourhood": "Weston",
   "slug": "WESTON",
-  "snapshots": ["2025-03-14", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
@@ -29,6 +29,42 @@
         }
       ],
       "confidence": 0.5
+    },
+    {
+      "type": "replacement",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 4074,
+          "survey_id": "273313"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 3052,
+          "survey_id": "658194"
+        }
+      ],
+      "confidence": 0.75
+    },
+    {
+      "type": "replacement",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 2425,
+          "survey_id": "273318"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 3145,
+          "survey_id": "658195"
+        }
+      ],
+      "confidence": 0.95
     }
   ],
   "by_survey_id": {
@@ -67,6 +103,52 @@
         {
           "snapshot": "2026-07-01",
           "survey_id": "657712"
+        }
+      ]
+    },
+    "658194": {
+      "snapshot": "2026-12-01",
+      "type": "replacement",
+      "confidence": 0.75,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "273313"
+        }
+      ]
+    },
+    "273313": {
+      "snapshot": "2026-07-01",
+      "type": "replacement",
+      "confidence": 0.75,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658194"
+        }
+      ]
+    },
+    "658195": {
+      "snapshot": "2026-12-01",
+      "type": "replacement",
+      "confidence": 0.95,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "273318"
+        }
+      ]
+    },
+    "273318": {
+      "snapshot": "2026-07-01",
+      "type": "replacement",
+      "confidence": 0.95,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658195"
         }
       ]
     }

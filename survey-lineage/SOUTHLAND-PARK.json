@@ -4,8 +4,8 @@
   "key_field": "id",
   "neighbourhood": "Southland Park",
   "slug": "SOUTHLAND-PARK",
-  "snapshots": ["2025-03-14", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
@@ -49,6 +49,1008 @@
         }
       ],
       "confidence": 0.87
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 3583273,
+          "survey_id": "395547"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 2944199,
+          "survey_id": "658666"
+        },
+        {
+          "area_sqft": 527532,
+          "survey_id": "658640"
+        }
+      ],
+      "confidence": 0.82
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 1055551,
+          "survey_id": "421270"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 615394,
+          "survey_id": "658210"
+        },
+        {
+          "area_sqft": 410984,
+          "survey_id": "658211"
+        }
+      ],
+      "confidence": 0.58
+    },
+    {
+      "type": "replacement",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 2045989,
+          "survey_id": "395548"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 2045988,
+          "survey_id": "658639"
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 1740701,
+          "survey_id": "395506"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 2874,
+          "survey_id": "658351"
+        },
+        {
+          "area_sqft": 5329,
+          "survey_id": "658302"
+        },
+        {
+          "area_sqft": 4137,
+          "survey_id": "658300"
+        },
+        {
+          "area_sqft": 276615,
+          "survey_id": "658234"
+        },
+        {
+          "area_sqft": 4367,
+          "survey_id": "658298"
+        },
+        {
+          "area_sqft": 4137,
+          "survey_id": "658304"
+        },
+        {
+          "area_sqft": 3001,
+          "survey_id": "658282"
+        },
+        {
+          "area_sqft": 4137,
+          "survey_id": "658293"
+        },
+        {
+          "area_sqft": 32246,
+          "survey_id": "658242"
+        },
+        {
+          "area_sqft": 61496,
+          "survey_id": "658274"
+        },
+        {
+          "area_sqft": 3001,
+          "survey_id": "658287"
+        },
+        {
+          "area_sqft": 3449,
+          "survey_id": "658341"
+        },
+        {
+          "area_sqft": 4137,
+          "survey_id": "658295"
+        },
+        {
+          "area_sqft": 3001,
+          "survey_id": "658278"
+        },
+        {
+          "area_sqft": 4090,
+          "survey_id": "658303"
+        },
+        {
+          "area_sqft": 79446,
+          "survey_id": "658241"
+        },
+        {
+          "area_sqft": 2401,
+          "survey_id": "658330"
+        },
+        {
+          "area_sqft": 3679,
+          "survey_id": "658349"
+        },
+        {
+          "area_sqft": 4137,
+          "survey_id": "658297"
+        },
+        {
+          "area_sqft": 4175,
+          "survey_id": "658294"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658347"
+        },
+        {
+          "area_sqft": 2401,
+          "survey_id": "658323"
+        },
+        {
+          "area_sqft": 447404,
+          "survey_id": "658245"
+        },
+        {
+          "area_sqft": 3679,
+          "survey_id": "658340"
+        },
+        {
+          "area_sqft": 4570,
+          "survey_id": "658292"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658342"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658343"
+        },
+        {
+          "area_sqft": 3679,
+          "survey_id": "658348"
+        },
+        {
+          "area_sqft": 3029,
+          "survey_id": "658338"
+        },
+        {
+          "area_sqft": 4137,
+          "survey_id": "658296"
+        },
+        {
+          "area_sqft": 3001,
+          "survey_id": "658275"
+        },
+        {
+          "area_sqft": 3679,
+          "survey_id": "658345"
+        },
+        {
+          "area_sqft": 83868,
+          "survey_id": "658258"
+        },
+        {
+          "area_sqft": 4137,
+          "survey_id": "658299"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658339"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658346"
+        },
+        {
+          "area_sqft": 2650,
+          "survey_id": "658319"
+        },
+        {
+          "area_sqft": 3001,
+          "survey_id": "658291"
+        },
+        {
+          "area_sqft": 3144,
+          "survey_id": "658263"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658350"
+        },
+        {
+          "area_sqft": 2995,
+          "survey_id": "658264"
+        },
+        {
+          "area_sqft": 3679,
+          "survey_id": "658344"
+        },
+        {
+          "area_sqft": 4120,
+          "survey_id": "658661"
+        },
+        {
+          "area_sqft": 8269,
+          "survey_id": "658664"
+        },
+        {
+          "area_sqft": 6838,
+          "survey_id": "658663"
+        },
+        {
+          "area_sqft": 4897,
+          "survey_id": "658662"
+        },
+        {
+          "area_sqft": 543847,
+          "survey_id": "658638"
+        },
+        {
+          "area_sqft": 4150,
+          "survey_id": "658660"
+        }
+      ],
+      "confidence": 0.57
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 1741311,
+          "survey_id": "395543"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 2874,
+          "survey_id": "658290"
+        },
+        {
+          "area_sqft": 3678,
+          "survey_id": "658318"
+        },
+        {
+          "area_sqft": 25592,
+          "survey_id": "658261"
+        },
+        {
+          "area_sqft": 103825,
+          "survey_id": "658277"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658307"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658289"
+        },
+        {
+          "area_sqft": 2701,
+          "survey_id": "658268"
+        },
+        {
+          "area_sqft": 26475,
+          "survey_id": "658283"
+        },
+        {
+          "area_sqft": 31415,
+          "survey_id": "658314"
+        },
+        {
+          "area_sqft": 2801,
+          "survey_id": "658315"
+        },
+        {
+          "area_sqft": 3678,
+          "survey_id": "658285"
+        },
+        {
+          "area_sqft": 2501,
+          "survey_id": "658325"
+        },
+        {
+          "area_sqft": 88091,
+          "survey_id": "658248"
+        },
+        {
+          "area_sqft": 2701,
+          "survey_id": "658270"
+        },
+        {
+          "area_sqft": 2510,
+          "survey_id": "658266"
+        },
+        {
+          "area_sqft": 2717,
+          "survey_id": "658269"
+        },
+        {
+          "area_sqft": 2400,
+          "survey_id": "658272"
+        },
+        {
+          "area_sqft": 2800,
+          "survey_id": "658288"
+        },
+        {
+          "area_sqft": 2801,
+          "survey_id": "658309"
+        },
+        {
+          "area_sqft": 3793,
+          "survey_id": "658281"
+        },
+        {
+          "area_sqft": 3678,
+          "survey_id": "658311"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658305"
+        },
+        {
+          "area_sqft": 21194,
+          "survey_id": "658239"
+        },
+        {
+          "area_sqft": 3678,
+          "survey_id": "658286"
+        },
+        {
+          "area_sqft": 59086,
+          "survey_id": "658238"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658321"
+        },
+        {
+          "area_sqft": 22047,
+          "survey_id": "658244"
+        },
+        {
+          "area_sqft": 2801,
+          "survey_id": "658306"
+        },
+        {
+          "area_sqft": 18274,
+          "survey_id": "658313"
+        },
+        {
+          "area_sqft": 2501,
+          "survey_id": "658284"
+        },
+        {
+          "area_sqft": 112030,
+          "survey_id": "658256"
+        },
+        {
+          "area_sqft": 31877,
+          "survey_id": "658255"
+        },
+        {
+          "area_sqft": 3678,
+          "survey_id": "658316"
+        },
+        {
+          "area_sqft": 3793,
+          "survey_id": "658280"
+        },
+        {
+          "area_sqft": 24858,
+          "survey_id": "658235"
+        },
+        {
+          "area_sqft": 2501,
+          "survey_id": "658320"
+        },
+        {
+          "area_sqft": 31877,
+          "survey_id": "658251"
+        },
+        {
+          "area_sqft": 2400,
+          "survey_id": "658271"
+        },
+        {
+          "area_sqft": 123093,
+          "survey_id": "658246"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658322"
+        },
+        {
+          "area_sqft": 23035,
+          "survey_id": "658240"
+        },
+        {
+          "area_sqft": 28766,
+          "survey_id": "658236"
+        },
+        {
+          "area_sqft": 2572,
+          "survey_id": "658279"
+        },
+        {
+          "area_sqft": 3678,
+          "survey_id": "658310"
+        },
+        {
+          "area_sqft": 2453,
+          "survey_id": "658267"
+        },
+        {
+          "area_sqft": 2670,
+          "survey_id": "658273"
+        },
+        {
+          "area_sqft": 4367,
+          "survey_id": "658326"
+        },
+        {
+          "area_sqft": 2840,
+          "survey_id": "658265"
+        }
+      ],
+      "confidence": 0.52
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 305106,
+          "survey_id": "395545"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 6086,
+          "survey_id": "658653"
+        },
+        {
+          "area_sqft": 3029,
+          "survey_id": "658379"
+        },
+        {
+          "area_sqft": 3680,
+          "survey_id": "658385"
+        },
+        {
+          "area_sqft": 3450,
+          "survey_id": "658382"
+        },
+        {
+          "area_sqft": 2701,
+          "survey_id": "658336"
+        },
+        {
+          "area_sqft": 2701,
+          "survey_id": "658360"
+        },
+        {
+          "area_sqft": 2875,
+          "survey_id": "658384"
+        },
+        {
+          "area_sqft": 2875,
+          "survey_id": "658383"
+        },
+        {
+          "area_sqft": 2876,
+          "survey_id": "658392"
+        },
+        {
+          "area_sqft": 3680,
+          "survey_id": "658381"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658380"
+        },
+        {
+          "area_sqft": 3680,
+          "survey_id": "658387"
+        },
+        {
+          "area_sqft": 2875,
+          "survey_id": "658389"
+        },
+        {
+          "area_sqft": 2701,
+          "survey_id": "658353"
+        },
+        {
+          "area_sqft": 3681,
+          "survey_id": "658390"
+        },
+        {
+          "area_sqft": 2650,
+          "survey_id": "658378"
+        },
+        {
+          "area_sqft": 22988,
+          "survey_id": "658410"
+        },
+        {
+          "area_sqft": 2875,
+          "survey_id": "658388"
+        },
+        {
+          "area_sqft": 3681,
+          "survey_id": "658391"
+        },
+        {
+          "area_sqft": 2401,
+          "survey_id": "658373"
+        },
+        {
+          "area_sqft": 2876,
+          "survey_id": "658393"
+        },
+        {
+          "area_sqft": 2401,
+          "survey_id": "658367"
+        },
+        {
+          "area_sqft": 4147,
+          "survey_id": "658659"
+        },
+        {
+          "area_sqft": 4368,
+          "survey_id": "658643"
+        },
+        {
+          "area_sqft": 4139,
+          "survey_id": "658648"
+        },
+        {
+          "area_sqft": 4138,
+          "survey_id": "658644"
+        },
+        {
+          "area_sqft": 4049,
+          "survey_id": "658650"
+        },
+        {
+          "area_sqft": 4139,
+          "survey_id": "658646"
+        },
+        {
+          "area_sqft": 4139,
+          "survey_id": "658649"
+        },
+        {
+          "area_sqft": 6294,
+          "survey_id": "658654"
+        },
+        {
+          "area_sqft": 22992,
+          "survey_id": "658642"
+        },
+        {
+          "area_sqft": 4369,
+          "survey_id": "658647"
+        },
+        {
+          "area_sqft": 3924,
+          "survey_id": "658656"
+        },
+        {
+          "area_sqft": 4143,
+          "survey_id": "658657"
+        },
+        {
+          "area_sqft": 4249,
+          "survey_id": "658651"
+        },
+        {
+          "area_sqft": 5022,
+          "survey_id": "658652"
+        },
+        {
+          "area_sqft": 4375,
+          "survey_id": "658658"
+        },
+        {
+          "area_sqft": 4513,
+          "survey_id": "658655"
+        },
+        {
+          "area_sqft": 3003,
+          "survey_id": "658641"
+        },
+        {
+          "area_sqft": 4138,
+          "survey_id": "658645"
+        }
+      ],
+      "confidence": 0.62
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 1394341,
+          "survey_id": "395302"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 23339,
+          "survey_id": "658225"
+        },
+        {
+          "area_sqft": 59088,
+          "survey_id": "658237"
+        },
+        {
+          "area_sqft": 98188,
+          "survey_id": "658221"
+        },
+        {
+          "area_sqft": 83235,
+          "survey_id": "658227"
+        },
+        {
+          "area_sqft": 130077,
+          "survey_id": "658223"
+        },
+        {
+          "area_sqft": 59015,
+          "survey_id": "658226"
+        },
+        {
+          "area_sqft": 96832,
+          "survey_id": "658230"
+        },
+        {
+          "area_sqft": 43574,
+          "survey_id": "658232"
+        },
+        {
+          "area_sqft": 35345,
+          "survey_id": "658220"
+        },
+        {
+          "area_sqft": 39907,
+          "survey_id": "658222"
+        },
+        {
+          "area_sqft": 56786,
+          "survey_id": "658228"
+        },
+        {
+          "area_sqft": 22076,
+          "survey_id": "658219"
+        },
+        {
+          "area_sqft": 24097,
+          "survey_id": "658217"
+        },
+        {
+          "area_sqft": 66361,
+          "survey_id": "658233"
+        },
+        {
+          "area_sqft": 43659,
+          "survey_id": "658218"
+        },
+        {
+          "area_sqft": 59799,
+          "survey_id": "658224"
+        },
+        {
+          "area_sqft": 99077,
+          "survey_id": "658216"
+        }
+      ],
+      "confidence": 0.56
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 1265561,
+          "survey_id": "395541"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 146097,
+          "survey_id": "658257"
+        },
+        {
+          "area_sqft": 62018,
+          "survey_id": "658262"
+        },
+        {
+          "area_sqft": 22380,
+          "survey_id": "658231"
+        },
+        {
+          "area_sqft": 69701,
+          "survey_id": "658247"
+        },
+        {
+          "area_sqft": 152126,
+          "survey_id": "658259"
+        },
+        {
+          "area_sqft": 140615,
+          "survey_id": "658260"
+        },
+        {
+          "area_sqft": 71566,
+          "survey_id": "658252"
+        },
+        {
+          "area_sqft": 478889,
+          "survey_id": "658253"
+        },
+        {
+          "area_sqft": 21521,
+          "survey_id": "658229"
+        },
+        {
+          "area_sqft": 156472,
+          "survey_id": "658254"
+        },
+        {
+          "area_sqft": 61710,
+          "survey_id": "658276"
+        }
+      ],
+      "confidence": 0.51
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 435089,
+          "survey_id": "395542"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 60057,
+          "survey_id": "658243"
+        },
+        {
+          "area_sqft": 106713,
+          "survey_id": "658249"
+        },
+        {
+          "area_sqft": 50014,
+          "survey_id": "658250"
+        }
+      ],
+      "confidence": 0.87
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 406443,
+          "survey_id": "395544"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 44410,
+          "survey_id": "658361"
+        },
+        {
+          "area_sqft": 171613,
+          "survey_id": "658355"
+        }
+      ],
+      "confidence": 0.51
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 443922,
+          "survey_id": "395546"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 4367,
+          "survey_id": "658409"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658327"
+        },
+        {
+          "area_sqft": 3678,
+          "survey_id": "658335"
+        },
+        {
+          "area_sqft": 4367,
+          "survey_id": "658407"
+        },
+        {
+          "area_sqft": 5773,
+          "survey_id": "658396"
+        },
+        {
+          "area_sqft": 4137,
+          "survey_id": "658406"
+        },
+        {
+          "area_sqft": 4367,
+          "survey_id": "658405"
+        },
+        {
+          "area_sqft": 6047,
+          "survey_id": "658400"
+        },
+        {
+          "area_sqft": 2801,
+          "survey_id": "658331"
+        },
+        {
+          "area_sqft": 3913,
+          "survey_id": "658375"
+        },
+        {
+          "area_sqft": 2501,
+          "survey_id": "658370"
+        },
+        {
+          "area_sqft": 20440,
+          "survey_id": "658362"
+        },
+        {
+          "area_sqft": 4746,
+          "survey_id": "658374"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658368"
+        },
+        {
+          "area_sqft": 4367,
+          "survey_id": "658403"
+        },
+        {
+          "area_sqft": 24539,
+          "survey_id": "658371"
+        },
+        {
+          "area_sqft": 2601,
+          "survey_id": "658377"
+        },
+        {
+          "area_sqft": 4367,
+          "survey_id": "658366"
+        },
+        {
+          "area_sqft": 4188,
+          "survey_id": "658402"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658328"
+        },
+        {
+          "area_sqft": 4137,
+          "survey_id": "658356"
+        },
+        {
+          "area_sqft": 22107,
+          "survey_id": "658329"
+        },
+        {
+          "area_sqft": 2801,
+          "survey_id": "658337"
+        },
+        {
+          "area_sqft": 3678,
+          "survey_id": "658357"
+        },
+        {
+          "area_sqft": 4367,
+          "survey_id": "658408"
+        },
+        {
+          "area_sqft": 8629,
+          "survey_id": "658399"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658359"
+        },
+        {
+          "area_sqft": 4403,
+          "survey_id": "658401"
+        },
+        {
+          "area_sqft": 4367,
+          "survey_id": "658333"
+        },
+        {
+          "area_sqft": 4367,
+          "survey_id": "658404"
+        },
+        {
+          "area_sqft": 75246,
+          "survey_id": "658394"
+        },
+        {
+          "area_sqft": 3678,
+          "survey_id": "658334"
+        },
+        {
+          "area_sqft": 3913,
+          "survey_id": "658376"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658363"
+        },
+        {
+          "area_sqft": 2801,
+          "survey_id": "658358"
+        },
+        {
+          "area_sqft": 2801,
+          "survey_id": "658365"
+        },
+        {
+          "area_sqft": 3678,
+          "survey_id": "658354"
+        },
+        {
+          "area_sqft": 2874,
+          "survey_id": "658369"
+        }
+      ],
+      "confidence": 0.57
     }
   ],
   "by_survey_id": {
@@ -203,6 +1205,3274 @@
         {
           "snapshot": "2026-07-01",
           "survey_id": "657688"
+        }
+      ]
+    },
+    "658666": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.82,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395547"
+        }
+      ]
+    },
+    "658640": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.82,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395547"
+        }
+      ]
+    },
+    "395547": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.82,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658666"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658640"
+        }
+      ]
+    },
+    "658210": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.58,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "421270"
+        }
+      ]
+    },
+    "658211": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.58,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "421270"
+        }
+      ]
+    },
+    "421270": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.58,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658210"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658211"
+        }
+      ]
+    },
+    "658639": {
+      "snapshot": "2026-12-01",
+      "type": "replacement",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395548"
+        }
+      ]
+    },
+    "395548": {
+      "snapshot": "2026-07-01",
+      "type": "replacement",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658639"
+        }
+      ]
+    },
+    "658351": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658302": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658300": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658234": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658298": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658304": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658282": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658293": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658242": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658274": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658287": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658341": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658295": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658278": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658303": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658241": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658330": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658349": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658297": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658294": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658347": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658323": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658245": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658340": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658292": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658342": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658343": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658348": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658338": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658296": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658275": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658345": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658258": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658299": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658339": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658346": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658319": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658291": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658263": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658350": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658264": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658344": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658661": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658664": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658663": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658662": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658638": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "658660": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395506"
+        }
+      ]
+    },
+    "395506": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658351"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658302"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658234"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658298"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658304"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658282"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658293"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658242"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658274"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658287"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658341"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658295"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658278"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658303"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658241"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658330"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658349"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658297"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658294"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658347"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658323"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658245"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658340"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658292"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658342"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658343"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658348"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658338"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658296"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658275"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658345"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658258"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658299"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658339"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658346"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658319"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658291"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658263"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658350"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658264"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658344"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658661"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658664"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658663"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658662"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658638"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658660"
+        }
+      ]
+    },
+    "658290": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658318": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658261": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658277": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658307": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658289": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658268": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658283": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658314": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658315": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658285": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658325": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658248": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658270": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658266": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658269": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658272": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658288": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658309": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658281": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658311": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658305": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658239": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658286": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658238": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658321": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658244": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658306": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658313": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658284": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658256": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658255": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658316": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658280": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658235": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658320": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658251": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658271": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658246": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658322": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658240": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658236": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658279": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658310": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658267": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658273": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658326": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "658265": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395543"
+        }
+      ]
+    },
+    "395543": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.52,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658290"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658318"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658261"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658277"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658307"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658289"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658268"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658283"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658314"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658315"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658285"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658325"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658248"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658270"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658266"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658269"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658272"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658288"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658309"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658281"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658311"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658305"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658239"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658286"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658238"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658321"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658244"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658306"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658313"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658284"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658256"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658255"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658316"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658280"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658235"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658320"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658251"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658271"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658246"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658322"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658240"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658236"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658279"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658310"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658267"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658273"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658326"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658265"
+        }
+      ]
+    },
+    "658653": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658379": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658385": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658382": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658336": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658360": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658384": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658383": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658392": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658381": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658380": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658387": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658389": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658353": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658390": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658378": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658410": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658388": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658391": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658373": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658393": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658367": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658659": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658643": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658648": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658644": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658650": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658646": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658649": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658654": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658642": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658647": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658656": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658657": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658651": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658652": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658658": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658655": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658641": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "658645": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395545"
+        }
+      ]
+    },
+    "395545": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.62,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658653"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658379"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658385"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658382"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658336"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658360"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658384"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658383"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658392"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658381"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658380"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658387"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658389"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658353"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658390"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658378"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658410"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658388"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658391"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658373"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658393"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658367"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658659"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658643"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658648"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658644"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658650"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658646"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658649"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658654"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658642"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658647"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658656"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658657"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658651"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658652"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658658"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658655"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658641"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658645"
+        }
+      ]
+    },
+    "658225": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658237": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658221": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658227": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658223": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658226": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658230": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658232": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658220": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658222": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658228": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658219": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658217": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658233": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658218": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658224": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "658216": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395302"
+        }
+      ]
+    },
+    "395302": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.56,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658225"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658237"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658221"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658227"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658223"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658226"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658230"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658232"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658220"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658222"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658228"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658219"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658217"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658233"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658218"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658224"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658216"
+        }
+      ]
+    },
+    "658257": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395541"
+        }
+      ]
+    },
+    "658262": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395541"
+        }
+      ]
+    },
+    "658231": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395541"
+        }
+      ]
+    },
+    "658247": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395541"
+        }
+      ]
+    },
+    "658259": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395541"
+        }
+      ]
+    },
+    "658260": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395541"
+        }
+      ]
+    },
+    "658252": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395541"
+        }
+      ]
+    },
+    "658253": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395541"
+        }
+      ]
+    },
+    "658229": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395541"
+        }
+      ]
+    },
+    "658254": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395541"
+        }
+      ]
+    },
+    "658276": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395541"
+        }
+      ]
+    },
+    "395541": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658257"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658262"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658231"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658247"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658259"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658260"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658252"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658253"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658229"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658254"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658276"
+        }
+      ]
+    },
+    "658243": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.87,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395542"
+        }
+      ]
+    },
+    "658249": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.87,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395542"
+        }
+      ]
+    },
+    "658250": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.87,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395542"
+        }
+      ]
+    },
+    "395542": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.87,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658243"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658249"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658250"
+        }
+      ]
+    },
+    "658361": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395544"
+        }
+      ]
+    },
+    "658355": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395544"
+        }
+      ]
+    },
+    "395544": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.51,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658361"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658355"
+        }
+      ]
+    },
+    "658409": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658327": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658335": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658407": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658396": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658406": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658405": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658400": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658331": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658375": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658370": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658362": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658374": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658368": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658403": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658371": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658377": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658366": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658402": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658328": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658356": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658329": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658337": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658357": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658408": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658399": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658359": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658401": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658333": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658404": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658394": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658334": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658376": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658363": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658358": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658365": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658354": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "658369": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "395546"
+        }
+      ]
+    },
+    "395546": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658409"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658327"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658335"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658407"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658396"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658406"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658405"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658331"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658375"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658370"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658362"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658374"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658368"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658403"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658371"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658377"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658366"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658402"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658328"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658356"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658329"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658337"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658357"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658408"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658399"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658359"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658401"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658333"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658404"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658394"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658334"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658376"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658363"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658358"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658365"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658354"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658369"
         }
       ]
     }

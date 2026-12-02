@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "layer": "survey",
+  "key_field": "id",
+  "neighbourhood": "Dakota Crossing",
+  "slug": "DAKOTA-CROSSING",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "replacement",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 32695,
+          "survey_id": "594393"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 32695,
+          "survey_id": "659803"
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 280505,
+          "survey_id": "557957"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 171133,
+          "survey_id": "659797"
+        },
+        {
+          "area_sqft": 171133,
+          "survey_id": "659796"
+        },
+        {
+          "area_sqft": 109372,
+          "survey_id": "659795"
+        }
+      ],
+      "confidence": 0.61
+    },
+    {
+      "type": "replacement",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 217362,
+          "survey_id": "470635"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 217362,
+          "survey_id": "659801"
+        }
+      ],
+      "confidence": 1
+    }
+  ],
+  "by_survey_id": {
+    "659803": {
+      "snapshot": "2026-12-01",
+      "type": "replacement",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "594393"
+        }
+      ]
+    },
+    "594393": {
+      "snapshot": "2026-07-01",
+      "type": "replacement",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659803"
+        }
+      ]
+    },
+    "659797": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.61,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "557957"
+        }
+      ]
+    },
+    "659796": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.61,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "557957"
+        }
+      ]
+    },
+    "659795": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.61,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "557957"
+        }
+      ]
+    },
+    "557957": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.61,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659797"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659796"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659795"
+        }
+      ]
+    },
+    "659801": {
+      "snapshot": "2026-12-01",
+      "type": "replacement",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "470635"
+        }
+      ]
+    },
+    "470635": {
+      "snapshot": "2026-07-01",
+      "type": "replacement",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659801"
+        }
+      ]
+    }
+  }
+}

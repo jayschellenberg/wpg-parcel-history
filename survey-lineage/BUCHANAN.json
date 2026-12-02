@@ -4,8 +4,8 @@
   "key_field": "id",
   "neighbourhood": "Buchanan",
   "slug": "BUCHANAN",
-  "snapshots": ["2025-03-14", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
@@ -66,6 +66,48 @@
         {
           "area_sqft": 3841,
           "survey_id": "656413"
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 6133,
+          "survey_id": "324344"
+        },
+        {
+          "area_sqft": 6133,
+          "survey_id": "324345"
+        },
+        {
+          "area_sqft": 4404,
+          "survey_id": "324346"
+        },
+        {
+          "area_sqft": 6134,
+          "survey_id": "324347"
+        },
+        {
+          "area_sqft": 6134,
+          "survey_id": "324348"
+        },
+        {
+          "area_sqft": 6132,
+          "survey_id": "324342"
+        },
+        {
+          "area_sqft": 6133,
+          "survey_id": "324343"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 41205,
+          "survey_id": "659755"
         }
       ],
       "confidence": 1
@@ -170,6 +212,125 @@
         {
           "snapshot": "2026-07-01",
           "survey_id": "656413"
+        }
+      ]
+    },
+    "659755": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "324344"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "324345"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "324346"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "324347"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "324348"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "324342"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "324343"
+        }
+      ]
+    },
+    "324344": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659755"
+        }
+      ]
+    },
+    "324345": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659755"
+        }
+      ]
+    },
+    "324346": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659755"
+        }
+      ]
+    },
+    "324347": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659755"
+        }
+      ]
+    },
+    "324348": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659755"
+        }
+      ]
+    },
+    "324342": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659755"
+        }
+      ]
+    },
+    "324343": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659755"
         }
       ]
     }

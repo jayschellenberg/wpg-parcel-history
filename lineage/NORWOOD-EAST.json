@@ -4,14 +4,14 @@
   "key_field": "roll_number",
   "neighbourhood": "Norwood East",
   "slug": "NORWOOD-EAST",
-  "snapshots": ["2023-11-13", "2025-02-26", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 6588,
@@ -32,8 +32,8 @@
     },
     {
       "type": "consolidation",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 6922,
@@ -54,8 +54,8 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 5997,
@@ -73,202 +73,121 @@
         }
       ],
       "confidence": 0.5
-    },
-    {
-      "type": "consolidation",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
-      "from": [
-        {
-          "area_sqft": 22191,
-          "roll": "06081311100"
-        },
-        {
-          "area_sqft": 4798,
-          "roll": "06081420000"
-        },
-        {
-          "area_sqft": 4796,
-          "roll": "06081421000"
-        }
-      ],
-      "to": [
-        {
-          "area_sqft": 31351,
-          "roll": "06093480780"
-        }
-      ],
-      "confidence": 0.99
     }
   ],
   "by_roll": {
     "06093479050": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "06081064000"
         }
       ]
     },
     "06093479055": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "06081064000"
         }
       ]
     },
     "06081064000": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "06093479050"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "06093479055"
         }
       ]
     },
     "06093479090": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "06081865000"
         },
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "06081866000"
         }
       ]
     },
     "06081865000": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "06093479090"
         }
       ]
     },
     "06081866000": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "06093479090"
         }
       ]
     },
     "06093479105": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "06081260000"
         }
       ]
     },
     "06093479100": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "06081260000"
         }
       ]
     },
     "06081260000": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "06093479105"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "06093479100"
-        }
-      ]
-    },
-    "06093480780": {
-      "snapshot": "2026-07-01",
-      "type": "consolidation",
-      "confidence": 0.99,
-      "predecessors": [
-        {
-          "snapshot": "2025-02-26",
-          "roll": "06081311100"
-        },
-        {
-          "snapshot": "2025-02-26",
-          "roll": "06081420000"
-        },
-        {
-          "snapshot": "2025-02-26",
-          "roll": "06081421000"
-        }
-      ]
-    },
-    "06081311100": {
-      "snapshot": "2025-02-26",
-      "type": "consolidation",
-      "confidence": 0.99,
-      "predecessors": null,
-      "successors": [
-        {
-          "snapshot": "2026-07-01",
-          "roll": "06093480780"
-        }
-      ]
-    },
-    "06081420000": {
-      "snapshot": "2025-02-26",
-      "type": "consolidation",
-      "confidence": 0.99,
-      "predecessors": null,
-      "successors": [
-        {
-          "snapshot": "2026-07-01",
-          "roll": "06093480780"
-        }
-      ]
-    },
-    "06081421000": {
-      "snapshot": "2025-02-26",
-      "type": "consolidation",
-      "confidence": 0.99,
-      "predecessors": null,
-      "successors": [
-        {
-          "snapshot": "2026-07-01",
-          "roll": "06093480780"
         }
       ]
     }

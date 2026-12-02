@@ -4,14 +4,14 @@
   "key_field": "roll_number",
   "neighbourhood": "Prairie Pointe",
   "slug": "PRAIRIE-POINTE",
-  "snapshots": ["2023-11-13", "2025-02-26", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 55191,
@@ -60,8 +60,8 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 71268,
@@ -122,8 +122,8 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 289950,
@@ -316,8 +316,8 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 215346,
@@ -502,8 +502,8 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 440353,
@@ -904,8 +904,8 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 167307,
@@ -1042,8 +1042,8 @@
     },
     {
       "type": "replacement",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
+      "from_snapshot": "2025-04-23",
+      "to_snapshot": "2025-11-06",
       "from": [
         {
           "area_sqft": 159577,
@@ -1060,8 +1060,8 @@
     },
     {
       "type": "replacement",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
+      "from_snapshot": "2025-04-23",
+      "to_snapshot": "2025-11-06",
       "from": [
         {
           "area_sqft": 167496,
@@ -1078,8 +1078,8 @@
     },
     {
       "type": "replacement",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
+      "from_snapshot": "2025-04-23",
+      "to_snapshot": "2025-11-06",
       "from": [
         {
           "area_sqft": 164694,
@@ -1096,8 +1096,8 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
+      "from_snapshot": "2025-04-23",
+      "to_snapshot": "2025-11-06",
       "from": [
         {
           "area_sqft": 303528,
@@ -1150,8 +1150,8 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
+      "from_snapshot": "2025-04-23",
+      "to_snapshot": "2025-11-06",
       "from": [
         {
           "area_sqft": 236658,
@@ -1352,8 +1352,8 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
+      "from_snapshot": "2025-04-23",
+      "to_snapshot": "2025-11-06",
       "from": [
         {
           "area_sqft": 115690,
@@ -1470,8 +1470,8 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
+      "from_snapshot": "2025-04-23",
+      "to_snapshot": "2025-11-06",
       "from": [
         {
           "area_sqft": 287095,
@@ -1665,5625 +1665,5625 @@
   ],
   "by_roll": {
     "03093014790": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993360"
         }
       ]
     },
     "03093014795": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993360"
         }
       ]
     },
     "03093014800": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993360"
         }
       ]
     },
     "03093014805": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993360"
         }
       ]
     },
     "03093014810": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993360"
         }
       ]
     },
     "03093014815": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993360"
         }
       ]
     },
     "03093014820": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993360"
         }
       ]
     },
     "03093014825": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993360"
         }
       ]
     },
     "03093014830": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993360"
         }
       ]
     },
     "03092993360": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 1,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014790"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014795"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014800"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014805"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014810"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014815"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014820"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014825"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014830"
         }
       ]
     },
     "03093014835": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03093014840": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03093014845": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03093014850": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03093014855": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03093014860": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03093014865": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03093014870": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03093014875": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03093014880": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03093014885": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03093014890": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993365"
         }
       ]
     },
     "03092993365": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014835"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014840"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014845"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014850"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014855"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014860"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014865"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014870"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014875"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014880"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014885"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014890"
         }
       ]
     },
     "03093014895": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014900": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014905": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014910": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014915": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014920": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014925": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014930": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014935": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014940": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014945": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014950": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014955": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014960": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014965": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014970": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014975": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014980": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014985": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014990": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093014995": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015000": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015005": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015010": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015015": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015020": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015025": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015030": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015035": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015040": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015045": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015050": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015055": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015060": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015065": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015070": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015075": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015080": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015085": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015090": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015095": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015100": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015105": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015110": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03093015115": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993370"
         }
       ]
     },
     "03092993370": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.95,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014895"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014900"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014905"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014910"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014915"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014920"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014925"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014930"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014935"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014940"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014945"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014950"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014955"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014960"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014965"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014970"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014975"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014980"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014985"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014990"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093014995"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015000"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015005"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015010"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015015"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015020"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015025"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015030"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015035"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015040"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015045"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015050"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015055"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015060"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015065"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015070"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015075"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015080"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015085"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015090"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015095"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015100"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015105"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015110"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015115"
         }
       ]
     },
     "03093015120": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015125": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015130": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015135": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015140": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015145": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015150": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015155": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015160": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015165": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015170": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015175": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015180": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015185": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015190": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015195": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015200": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015205": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015210": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015215": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015220": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015225": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015230": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015235": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015240": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015245": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015250": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015255": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015260": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015265": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015270": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015275": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015280": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015285": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015290": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015295": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015300": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015305": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015310": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015315": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015320": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015325": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03093015330": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993375"
         }
       ]
     },
     "03092993375": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015120"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015125"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015130"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015135"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015140"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015145"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015150"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015155"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015160"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015165"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015170"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015175"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015180"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015185"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015190"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015195"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015200"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015205"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015210"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015215"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015220"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015225"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015230"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015235"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015240"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015245"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015250"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015255"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015260"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015265"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015270"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015275"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015280"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015285"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015290"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015295"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015300"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015305"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015310"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015315"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015320"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015325"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015330"
         }
       ]
     },
     "03093015335": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015340": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015345": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015350": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015355": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015360": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015365": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015370": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015375": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015380": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015385": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015390": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015395": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015400": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015405": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015410": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015415": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015420": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015425": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015430": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015435": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015440": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015445": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015450": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015455": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015460": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015465": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015470": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015475": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015480": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015485": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015490": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015495": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015500": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015505": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015510": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015515": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015520": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015525": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015530": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015535": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015540": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015545": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015550": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015555": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015560": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015565": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015570": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015575": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015580": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015585": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015590": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015595": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015600": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015605": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015610": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015615": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015620": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015625": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015630": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015635": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015640": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015645": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015650": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015655": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015660": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015665": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015670": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015675": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015680": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015685": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015690": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015695": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015700": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015705": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015710": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015715": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015720": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015725": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015730": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015735": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015740": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015745": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015750": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015755": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015760": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015765": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015770": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015775": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015780": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015785": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015790": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015795": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015800": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015805": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015810": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03093015815": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993380"
         }
       ]
     },
     "03092993380": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.82,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015335"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015340"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015345"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015350"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015355"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015360"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015365"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015370"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015375"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015380"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015385"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015390"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015395"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015400"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015405"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015410"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015415"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015420"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015425"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015430"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015435"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015440"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015445"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015450"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015455"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015460"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015465"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015470"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015475"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015480"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015485"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015490"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015495"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015500"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015505"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015510"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015515"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015520"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015525"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015530"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015535"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015540"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015545"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015550"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015555"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015560"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015565"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015570"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015575"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015580"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015585"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015590"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015595"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015600"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015605"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015610"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015615"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015620"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015625"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015630"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015635"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015640"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015645"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015650"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015655"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015660"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015665"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015670"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015675"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015680"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015685"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015690"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015695"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015700"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015705"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015710"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015715"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015720"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015725"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015730"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015735"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015740"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015745"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015750"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015755"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015760"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015765"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015770"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015775"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015780"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015785"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015790"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015795"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015800"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015805"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015810"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015815"
         }
       ]
     },
     "03093015820": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015825": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015830": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015835": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015840": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015845": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015850": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015855": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015860": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015865": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015870": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015875": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015880": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015885": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015890": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015895": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015900": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015905": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015910": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015915": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015920": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015925": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015930": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015935": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015940": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015945": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015950": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015955": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015960": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015965": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03093015970": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03092993385"
         }
       ]
     },
     "03092993385": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.94,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015820"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015825"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015830"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015835"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015840"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015845"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015850"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015855"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015860"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015865"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015870"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015875"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015880"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015885"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015890"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015895"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015900"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015905"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015910"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015915"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015920"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015925"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015930"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015935"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015940"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015945"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015950"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015955"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015960"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015965"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093015970"
         }
       ]
     },
     "03093017960": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "replacement",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993430"
         }
       ]
     },
     "03092993430": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-04-23",
       "type": "replacement",
       "confidence": 1,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017960"
         }
       ]
     },
     "03093017965": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "replacement",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993425"
         }
       ]
     },
     "03092993425": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-04-23",
       "type": "replacement",
       "confidence": 1,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017965"
         }
       ]
     },
     "03093018380": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "replacement",
       "confidence": 0.98,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993410"
         }
       ]
     },
     "03092993410": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-04-23",
       "type": "replacement",
       "confidence": 0.98,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018380"
         }
       ]
     },
     "03093018385": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.86,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993405"
         }
       ]
     },
     "03093018335": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.86,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993405"
         }
       ]
     },
     "03093018340": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.86,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993405"
         }
       ]
     },
     "03093018345": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.86,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993405"
         }
       ]
     },
     "03093018350": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.86,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993405"
         }
       ]
     },
     "03093018355": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.86,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993405"
         }
       ]
     },
     "03093018360": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.86,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993405"
         }
       ]
     },
     "03093018365": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.86,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993405"
         }
       ]
     },
     "03093018370": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.86,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993405"
         }
       ]
     },
     "03093018375": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.86,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03092993405"
         }
       ]
     },
     "03092993405": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-04-23",
       "type": "subdivision",
       "confidence": 0.86,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018385"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018335"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018340"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018345"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018350"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018355"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018360"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018365"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018370"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018375"
         }
       ]
     },
     "03093017970": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093017975": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093017980": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093017985": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093017990": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093017995": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018000": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018005": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018010": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018015": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018020": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018025": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018030": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018035": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018040": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018045": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018050": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018055": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018060": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018065": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018070": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018075": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018080": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018085": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018090": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018095": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018100": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018105": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018110": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018115": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018120": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018125": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018130": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018135": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018140": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018145": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018150": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018155": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018160": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018165": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018170": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018175": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018180": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018185": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018190": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018195": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093018200": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014535"
         }
       ]
     },
     "03093014535": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-04-23",
       "type": "subdivision",
       "confidence": 0.62,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017970"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017975"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017980"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017985"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017990"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017995"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018000"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018005"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018010"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018015"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018020"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018025"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018030"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018035"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018040"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018045"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018050"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018055"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018060"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018065"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018070"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018075"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018080"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018085"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018090"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018095"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018100"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018105"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018110"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018115"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018120"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018125"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018130"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018135"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018140"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018145"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018150"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018155"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018160"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018165"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018170"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018175"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018180"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018185"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018190"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018195"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018200"
         }
       ]
     },
     "03093018205": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018210": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018215": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018220": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018225": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018230": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018235": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018240": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018245": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018250": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018255": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018260": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018265": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018270": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018275": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018280": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018285": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018290": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018295": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018300": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018305": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018310": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018315": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018320": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018325": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093018330": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014540"
         }
       ]
     },
     "03093014540": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-04-23",
       "type": "subdivision",
       "confidence": 0.99,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018205"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018210"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018215"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018220"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018225"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018230"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018235"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018240"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018245"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018250"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018255"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018260"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018265"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018270"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018275"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018280"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018285"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018290"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018295"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018300"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018305"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018310"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018315"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018320"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018325"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093018330"
         }
       ]
     },
     "03093017735": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017740": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017745": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017750": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017755": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017760": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017765": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017770": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017775": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017780": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017785": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017790": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017795": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017800": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017805": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017810": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017815": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017820": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017825": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017830": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017835": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017840": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017845": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017850": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017855": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017860": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017865": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017870": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017875": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017880": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017885": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017890": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017895": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017900": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017905": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017910": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017915": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017920": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017925": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017930": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017935": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017940": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017945": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017950": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093017955": {
-      "snapshot": "2026-07-01",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "03093014545"
         }
       ]
     },
     "03093014545": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-04-23",
       "type": "subdivision",
       "confidence": 0.74,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017735"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017740"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017745"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017750"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017755"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017760"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017765"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017770"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017775"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017780"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017785"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017790"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017795"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017800"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017805"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017810"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017815"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017820"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017825"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017830"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017835"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017840"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017845"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017850"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017855"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017860"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017865"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017870"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017875"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017880"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017885"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017890"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017895"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017900"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017905"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017910"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017915"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017920"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017925"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017930"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017935"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017940"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017945"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017950"
         },
         {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "03093017955"
         }
       ]

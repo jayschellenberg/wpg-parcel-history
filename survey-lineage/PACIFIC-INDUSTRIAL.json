@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "layer": "survey",
+  "key_field": "id",
+  "neighbourhood": "Pacific Industrial",
+  "slug": "PACIFIC-INDUSTRIAL",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 4377,
+          "survey_id": "273720"
+        },
+        {
+          "area_sqft": 4369,
+          "survey_id": "273732"
+        },
+        {
+          "area_sqft": 4321,
+          "survey_id": "273734"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 13067,
+          "survey_id": "659984"
+        }
+      ],
+      "confidence": 1
+    }
+  ],
+  "by_survey_id": {
+    "659984": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "273720"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "273732"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "273734"
+        }
+      ]
+    },
+    "273720": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659984"
+        }
+      ]
+    },
+    "273732": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659984"
+        }
+      ]
+    },
+    "273734": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659984"
+        }
+      ]
+    }
+  }
+}

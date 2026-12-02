@@ -4,14 +4,14 @@
   "key_field": "roll_number",
   "neighbourhood": "Fort Richmond",
   "slug": "FORT-RICHMOND",
-  "snapshots": ["2023-11-13", "2025-02-26", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 86808,
@@ -40,29 +40,7 @@
     },
     {
       "type": "consolidation",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
-      "from": [
-        {
-          "area_sqft": 540840,
-          "roll": "03041427000"
-        },
-        {
-          "area_sqft": 135663,
-          "roll": "03041431000"
-        }
-      ],
-      "to": [
-        {
-          "area_sqft": 676709,
-          "roll": "03093018830"
-        }
-      ],
-      "confidence": 1
-    },
-    {
-      "type": "consolidation",
-      "from_snapshot": "2025-02-26",
+      "from_snapshot": "2025-11-06",
       "to_snapshot": "2026-07-01",
       "from": [
         {
@@ -93,12 +71,12 @@
   ],
   "by_roll": {
     "03093017185": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-11-06",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03091516500"
         }
       ],
@@ -110,12 +88,12 @@
       ]
     },
     "03093017190": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-11-06",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03091516500"
         }
       ],
@@ -127,12 +105,12 @@
       ]
     },
     "03093017195": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-11-06",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03091516500"
         }
       ],
@@ -144,12 +122,12 @@
       ]
     },
     "03093017200": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-11-06",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "03091516500"
         }
       ],
@@ -161,65 +139,26 @@
       ]
     },
     "03091516500": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 1,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093017185"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093017190"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093017195"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "03093017200"
-        }
-      ]
-    },
-    "03093018830": {
-      "snapshot": "2026-07-01",
-      "type": "consolidation",
-      "confidence": 1,
-      "predecessors": [
-        {
-          "snapshot": "2025-02-26",
-          "roll": "03041427000"
-        },
-        {
-          "snapshot": "2025-02-26",
-          "roll": "03041431000"
-        }
-      ]
-    },
-    "03041427000": {
-      "snapshot": "2025-02-26",
-      "type": "consolidation",
-      "confidence": 1,
-      "predecessors": null,
-      "successors": [
-        {
-          "snapshot": "2026-07-01",
-          "roll": "03093018830"
-        }
-      ]
-    },
-    "03041431000": {
-      "snapshot": "2025-02-26",
-      "type": "consolidation",
-      "confidence": 1,
-      "predecessors": null,
-      "successors": [
-        {
-          "snapshot": "2026-07-01",
-          "roll": "03093018830"
         }
       ]
     },
@@ -229,19 +168,19 @@
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "03093017185"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "03093017190"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "03093017195"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "03093017200"
         }
       ]

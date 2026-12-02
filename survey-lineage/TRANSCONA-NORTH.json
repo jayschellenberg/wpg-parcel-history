@@ -4,8 +4,8 @@
   "key_field": "id",
   "neighbourhood": "Transcona North",
   "slug": "TRANSCONA-NORTH",
-  "snapshots": ["2025-03-14", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
@@ -73,6 +73,24 @@
           "area_sqft": 2811,
           "survey_id": "656302"
         },
+        {
+          "area_sqft": 2199,
+          "survey_id": "656304"
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "type": "replacement",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 2199,
+          "survey_id": "656305"
+        }
+      ],
+      "to": [
         {
           "area_sqft": 2199,
           "survey_id": "656304"
@@ -200,12 +218,18 @@
     },
     "656305": {
       "snapshot": "2026-07-01",
-      "type": "subdivision",
+      "type": "replacement",
       "confidence": 1,
       "predecessors": [
         {
           "snapshot": "2025-03-14",
           "survey_id": "646728"
+        }
+      ],
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "656304"
         }
       ]
     },
@@ -221,13 +245,13 @@
       ]
     },
     "656304": {
-      "snapshot": "2026-07-01",
-      "type": "subdivision",
+      "snapshot": "2026-12-01",
+      "type": "replacement",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2025-03-14",
-          "survey_id": "646728"
+          "snapshot": "2026-07-01",
+          "survey_id": "656305"
         }
       ]
     },

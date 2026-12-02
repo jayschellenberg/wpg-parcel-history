@@ -4,8 +4,8 @@
   "key_field": "id",
   "neighbourhood": "Peguis",
   "slug": "PEGUIS",
-  "snapshots": ["2025-03-14", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
@@ -341,6 +341,62 @@
         }
       ],
       "confidence": 1
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 303757,
+          "survey_id": "474931"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 264173,
+          "survey_id": "659765"
+        },
+        {
+          "area_sqft": 39168,
+          "survey_id": "659766"
+        },
+        {
+          "area_sqft": 33121,
+          "survey_id": "659764"
+        }
+      ],
+      "confidence": 0.76
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 852456,
+          "survey_id": "474930"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 656970,
+          "survey_id": "659760"
+        },
+        {
+          "area_sqft": 29166,
+          "survey_id": "659762"
+        },
+        {
+          "area_sqft": 50402,
+          "survey_id": "659763"
+        },
+        {
+          "area_sqft": 30452,
+          "survey_id": "659761"
+        }
+      ],
+      "confidence": 0.77
     }
   ],
   "by_survey_id": {
@@ -1282,6 +1338,127 @@
         {
           "snapshot": "2026-07-01",
           "survey_id": "656672"
+        }
+      ]
+    },
+    "659765": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.76,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "474931"
+        }
+      ]
+    },
+    "659766": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.76,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "474931"
+        }
+      ]
+    },
+    "659764": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.76,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "474931"
+        }
+      ]
+    },
+    "474931": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.76,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659765"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659766"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659764"
+        }
+      ]
+    },
+    "659760": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.77,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "474930"
+        }
+      ]
+    },
+    "659762": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.77,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "474930"
+        }
+      ]
+    },
+    "659763": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.77,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "474930"
+        }
+      ]
+    },
+    "659761": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.77,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "474930"
+        }
+      ]
+    },
+    "474930": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.77,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659760"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659762"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659763"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659761"
         }
       ]
     }

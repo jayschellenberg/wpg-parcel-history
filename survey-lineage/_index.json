@@ -2,14 +2,20 @@
   "schema": 1,
   "layer": "survey",
   "key_field": "id",
-  "generated": "2026-07-01T12:45:23-0500",
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
-  "snapshots": ["2025-03-14", "2026-07-01"],
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
   "neighbourhoods": {
+    "BEAUMONT": {
+      "events": 6
+    },
     "BETSWORTH": {
       "events": 2
     },
     "BOOTH": {
+      "events": 1
+    },
+    "BRIDGWATER-LAKES": {
       "events": 1
     },
     "BROOKLANDS": {
@@ -19,13 +25,16 @@
       "events": 1
     },
     "BUCHANAN": {
-      "events": 3
+      "events": 4
     },
     "BUFFALO": {
       "events": 1
     },
     "CENTENNIAL": {
       "events": 1
+    },
+    "CENTRAL-RIVER-HEIGHTS": {
+      "events": 2
     },
     "CENTRAL-ST-BONIFACE": {
       "events": 2
@@ -38,6 +47,9 @@
     },
     "CIVIC-CENTRE": {
       "events": 1
+    },
+    "DAKOTA-CROSSING": {
+      "events": 3
     },
     "DANIEL-MCINTYRE": {
       "events": 1
@@ -58,13 +70,22 @@
       "events": 1
     },
     "ERIC-COY": {
-      "events": 1
+      "events": 2
+    },
+    "EXCHANGE-DISTRICT": {
+      "events": 2
     },
     "FORT-RICHMOND": {
       "events": 4
     },
     "GLENWOOD": {
-      "events": 2
+      "events": 4
+    },
+    "GRANT-PARK": {
+      "events": 1
+    },
+    "GRASSIE": {
+      "events": 3
     },
     "JEFFERSON": {
       "events": 1
@@ -76,13 +97,13 @@
       "events": 5
     },
     "KING-EDWARD": {
-      "events": 2
+      "events": 4
     },
     "LEGISLATURE": {
       "events": 1
     },
     "LEILA-NORTH": {
-      "events": 1
+      "events": 2
     },
     "LINDEN-RIDGE": {
       "events": 1
@@ -93,8 +114,14 @@
     "LORD-ROBERTS": {
       "events": 2
     },
-    "MAYBANK": {
+    "LORD-SELKIRK-PARK": {
       "events": 2
+    },
+    "MARGARET-PARK": {
+      "events": 1
+    },
+    "MAYBANK": {
+      "events": 3
     },
     "MCLEOD-INDUSTRIAL": {
       "events": 1
@@ -103,7 +130,7 @@
       "events": 1
     },
     "MELROSE": {
-      "events": 4
+      "events": 6
     },
     "MINNETONKA": {
       "events": 1
@@ -124,7 +151,7 @@
       "events": 1
     },
     "NORTH-INKSTER-INDUSTRIAL": {
-      "events": 3
+      "events": 7
     },
     "NORTH-POINT-DOUGLAS": {
       "events": 1
@@ -133,7 +160,10 @@
       "events": 4
     },
     "NORTH-ST-BONIFACE": {
-      "events": 4
+      "events": 6
+    },
+    "NORWOOD-EAST": {
+      "events": 1
     },
     "NORWOOD-WEST": {
       "events": 1
@@ -141,8 +171,14 @@
     "OAK-POINT-HIGHWAY": {
       "events": 1
     },
+    "PACIFIC-INDUSTRIAL": {
+      "events": 1
+    },
+    "PARKER": {
+      "events": 17
+    },
     "PEGUIS": {
-      "events": 7
+      "events": 9
     },
     "POINT-ROAD": {
       "events": 1
@@ -163,7 +199,7 @@
       "events": 1
     },
     "RIVER-EAST": {
-      "events": 3
+      "events": 4
     },
     "RIVER-OSBORNE": {
       "events": 1
@@ -186,8 +222,11 @@
     "ROSSMERE-A": {
       "events": 3
     },
+    "ROSSMERE-B": {
+      "events": 1
+    },
     "SAGE-CREEK": {
-      "events": 24
+      "events": 28
     },
     "SASKATCHEWAN-NORTH": {
       "events": 2
@@ -195,20 +234,26 @@
     "SEVEN-OAKS": {
       "events": 4
     },
+    "SHAUGHNESSY-PARK": {
+      "events": 1
+    },
     "SIR-JOHN-FRANKLIN": {
       "events": 3
     },
-    "SOUTHLAND-PARK": {
+    "SOUTH-RIVER-HEIGHTS": {
       "events": 1
+    },
+    "SOUTHLAND-PARK": {
+      "events": 12
     },
     "SPENCE": {
-      "events": 2
+      "events": 4
     },
     "SPRINGFIELD-NORTH": {
-      "events": 1
+      "events": 2
     },
     "ST-BONIFACE-INDUSTRIAL-PARK": {
-      "events": 1
+      "events": 2
     },
     "ST-GEORGE": {
       "events": 2
@@ -226,10 +271,13 @@
       "events": 2
     },
     "TRANSCONA-NORTH": {
-      "events": 2
+      "events": 3
     },
     "TRANSCONA-SOUTH": {
       "events": 2
+    },
+    "TRANSCONA-YARDS": {
+      "events": 1
     },
     "TUXEDO-INDUSTRIAL": {
       "events": 7
@@ -238,16 +286,22 @@
       "events": 3
     },
     "VARENNES": {
-      "events": 2
+      "events": 5
     },
     "VARSITY-VIEW": {
-      "events": 1
+      "events": 2
     },
     "VIALOUX": {
       "events": 1
     },
+    "VICTORIA-WEST": {
+      "events": 1
+    },
+    "WAVERLEY-HEIGHTS": {
+      "events": 1
+    },
     "WAVERLEY-WEST-B": {
-      "events": 58
+      "events": 59
     },
     "WELLINGTON-CRESCENT": {
       "events": 3
@@ -256,7 +310,7 @@
       "events": 1
     },
     "WEST-BROADWAY": {
-      "events": 3
+      "events": 5
     },
     "WEST-KILDONAN-INDUSTRIAL": {
       "events": 1
@@ -265,10 +319,13 @@
       "events": 1
     },
     "WESTON": {
-      "events": 1
+      "events": 3
     },
     "WILKES-SOUTH": {
       "events": 2
+    },
+    "WINDSOR-PARK": {
+      "events": 1
     },
     "WORTHINGTON": {
       "events": 2

@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "UNASSIGNED.json",
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "survey_id": "523788", "plan": "3853", "lot": "PT B", "block": null, "description": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -97.092145, 49.968292 ], [ -97.086228, 49.965637 ], [ -97.085888, 49.96595 ], [ -97.091798, 49.968601 ], [ -97.094851, 49.966713 ], [ -97.094762, 49.966673 ], [ -97.092145, 49.968292 ] ] ] } },
+{ "type": "Feature", "properties": { "survey_id": "430976", "plan": "374", "lot": null, "block": null, "description": "Part Plan, outside city limit" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -97.219673, 49.802952 ], [ -97.219847, 49.802612 ], [ -97.219673, 49.802486 ], [ -97.219673, 49.802952 ] ] ] } },
+{ "type": "Feature", "properties": { "survey_id": "305103", "plan": "10204", "lot": "F", "block": null, "description": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -96.957684, 49.900503 ], [ -96.95836, 49.900509 ], [ -96.957182, 49.898299 ], [ -96.957206, 49.899607 ], [ -96.957684, 49.900503 ] ] ] } }
+]
+}

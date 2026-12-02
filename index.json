@@ -1,9 +1,27 @@
 {
   "dataset": "wpg-parcel-history",
   "schema": 2,
-  "generated": "2026-07-10T10:45:26-0500",
+  "generated": "2026-12-02T17:33:29-0500",
   "cdn": "https://cdn.jsdelivr.net/gh/jayschellenberg/wpg-parcel-history@main",
   "snapshots": {
+    "2026-12-01": {
+      "snapshot_id": "2026-12-01",
+      "layers": {
+        "parcels": {
+          "source_date": "2026-12-01",
+          "features": 245292
+        },
+        "survey": {
+          "source_date": "2026-12-01",
+          "features": 262957
+        },
+        "zoning": {
+          "source_date": "2026-12-01",
+          "features": 18532
+        }
+      },
+      "neighbourhood_count": 238
+    },
     "2026-07-01": {
       "snapshot_id": "2026-07-01",
       "layers": {
@@ -22,6 +40,26 @@
       },
       "neighbourhood_count": 235
     },
+    "2025-11-06": {
+      "snapshot_id": "2025-11-06",
+      "layers": {
+        "parcels": {
+          "source_date": "2025-11-06",
+          "features": 244576
+        }
+      },
+      "neighbourhood_count": 237
+    },
+    "2025-04-23": {
+      "snapshot_id": "2025-04-23",
+      "layers": {
+        "parcels": {
+          "source_date": "2025-04-23",
+          "features": 244068
+        }
+      },
+      "neighbourhood_count": 237
+    },
     "2025-03-14": {
       "snapshot_id": "2025-03-14",
       "layers": {
@@ -32,15 +70,25 @@
       },
       "neighbourhood_count": 235
     },
-    "2025-02-26": {
-      "snapshot_id": "2025-02-26",
+    "2024-12-12": {
+      "snapshot_id": "2024-12-12",
       "layers": {
         "parcels": {
-          "source_date": "2025-02-26",
-          "features": 244006
+          "source_date": "2024-12-12",
+          "features": 243582
         }
       },
-      "neighbourhood_count": 235
+      "neighbourhood_count": 237
+    },
+    "2024-03-15": {
+      "snapshot_id": "2024-03-15",
+      "layers": {
+        "parcels": {
+          "source_date": "2024-03-15",
+          "features": 241978
+        }
+      },
+      "neighbourhood_count": 237
     },
     "2023-11-13": {
       "snapshot_id": "2023-11-13",

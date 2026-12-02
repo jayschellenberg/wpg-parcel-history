@@ -1,0 +1,2748 @@
+{
+  "schema": 1,
+  "layer": "assessment",
+  "key_field": "roll_number",
+  "neighbourhood": "Montcalm",
+  "slug": "MONTCALM",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "reconfiguration",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 168271,
+          "roll": "03091344300"
+        },
+        {
+          "area_sqft": 168271,
+          "roll": "03091344400"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 106408,
+          "roll": "03091338100"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091338200"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091338300"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091338400"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091338500"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091338600"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091338700"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091338800"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091338900"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091339000"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091339100"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091339200"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091339300"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091339400"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091339500"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091339600"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091339700"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091339800"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091339900"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091340000"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091340100"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091340200"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091340300"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091340400"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091340500"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091340600"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091340700"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091340800"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091340900"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091341000"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091341100"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091341200"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091341300"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091341400"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091341500"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091341600"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091341700"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091341800"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091341900"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091342000"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091342100"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091342200"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091342300"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091342400"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091342500"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091342600"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091342700"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091342800"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091342900"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091343000"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091343100"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091343200"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091343300"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091343400"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091343500"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091343600"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091343700"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091343800"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091343900"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091344000"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091344100"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091589000"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091589100"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091589200"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091589300"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091589400"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091589500"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091589600"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091589700"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091589800"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091589900"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091590000"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091590100"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091590200"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091590300"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091590400"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091590500"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091590600"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091590700"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091590800"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091590900"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091591000"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091591100"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091591200"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091591300"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091591400"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091591500"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091591600"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091591700"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091591800"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091591900"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091592000"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091592100"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091592200"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091592300"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091592400"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091592500"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091592600"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091592700"
+        },
+        {
+          "area_sqft": 106408,
+          "roll": "03091592800"
+        }
+      ],
+      "confidence": 0.63
+    }
+  ],
+  "by_roll": {
+    "03091338100": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091338200": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091338300": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091338400": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091338500": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091338600": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091338700": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091338800": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091338900": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091339000": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091339100": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091339200": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091339300": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091339400": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091339500": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091339600": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091339700": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091339800": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091339900": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091340000": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091340100": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091340200": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091340300": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091340400": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091340500": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091340600": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091340700": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091340800": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091340900": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091341000": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091341100": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091341200": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091341300": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091341400": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091341500": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091341600": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091341700": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091341800": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091341900": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091342000": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091342100": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091342200": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091342300": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091342400": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091342500": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091342600": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091342700": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091342800": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091342900": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091343000": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091343100": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091343200": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091343300": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091343400": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091343500": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091343600": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091343700": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091343800": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091343900": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091344000": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091344100": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091589000": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091589100": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091589200": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091589300": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091589400": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091589500": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091589600": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091589700": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091589800": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091589900": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091590000": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091590100": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091590200": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091590300": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091590400": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091590500": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091590600": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091590700": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091590800": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091590900": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091591000": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091591100": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091591200": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091591300": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091591400": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091591500": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091591600": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091591700": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091591800": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091591900": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091592000": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091592100": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091592200": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091592300": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091592400": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091592500": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091592600": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091592700": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091592800": {
+      "snapshot": "2026-12-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344300"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "03091344400"
+        }
+      ]
+    },
+    "03091344300": {
+      "snapshot": "2026-07-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091344000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091344100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592800"
+        }
+      ]
+    },
+    "03091344400": {
+      "snapshot": "2026-07-01",
+      "type": "reconfiguration",
+      "confidence": 0.63,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091338900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091339900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091340900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091341900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091342900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091343900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091344000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091344100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091589900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091590900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591800"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091591900"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592000"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592100"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592300"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592400"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592500"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592600"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592700"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "03091592800"
+        }
+      ]
+    }
+  }
+}

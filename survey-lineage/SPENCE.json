@@ -4,8 +4,8 @@
   "key_field": "id",
   "neighbourhood": "Spence",
   "slug": "SPENCE",
-  "snapshots": ["2025-03-14", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
@@ -44,6 +44,54 @@
         {
           "area_sqft": 7715,
           "survey_id": "656939"
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 3795,
+          "survey_id": "332600"
+        },
+        {
+          "area_sqft": 7908,
+          "survey_id": "332562"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 11703,
+          "survey_id": "658942"
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 4746,
+          "survey_id": "332524"
+        },
+        {
+          "area_sqft": 3164,
+          "survey_id": "332539"
+        },
+        {
+          "area_sqft": 3163,
+          "survey_id": "332546"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 11073,
+          "survey_id": "658943"
         }
       ],
       "confidence": 1
@@ -109,6 +157,100 @@
         {
           "snapshot": "2026-07-01",
           "survey_id": "656939"
+        }
+      ]
+    },
+    "658942": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "332600"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "332562"
+        }
+      ]
+    },
+    "332600": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658942"
+        }
+      ]
+    },
+    "332562": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658942"
+        }
+      ]
+    },
+    "658943": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "332524"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "332539"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "332546"
+        }
+      ]
+    },
+    "332524": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658943"
+        }
+      ]
+    },
+    "332539": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658943"
+        }
+      ]
+    },
+    "332546": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658943"
         }
       ]
     }

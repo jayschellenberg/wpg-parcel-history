@@ -4,14 +4,14 @@
   "key_field": "roll_number",
   "neighbourhood": "Rockwood",
   "slug": "ROCKWOOD",
-  "snapshots": ["2023-11-13", "2025-02-26", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 10704,
@@ -32,51 +32,7 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
-      "from": [
-        {
-          "area_sqft": 4650,
-          "roll": "12030495000"
-        }
-      ],
-      "to": [
-        {
-          "area_sqft": 2325,
-          "roll": "12097810045"
-        },
-        {
-          "area_sqft": 2325,
-          "roll": "12097810040"
-        }
-      ],
-      "confidence": 0.5
-    },
-    {
-      "type": "consolidation",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
-      "from": [
-        {
-          "area_sqft": 6064,
-          "roll": "12030577000"
-        },
-        {
-          "area_sqft": 5460,
-          "roll": "12030579000"
-        }
-      ],
-      "to": [
-        {
-          "area_sqft": 11523,
-          "roll": "12097810105"
-        }
-      ],
-      "confidence": 1
-    },
-    {
-      "type": "subdivision",
-      "from_snapshot": "2025-02-26",
+      "from_snapshot": "2025-11-06",
       "to_snapshot": "2026-07-01",
       "from": [
         {
@@ -98,7 +54,7 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2025-02-26",
+      "from_snapshot": "2025-11-06",
       "to_snapshot": "2026-07-01",
       "from": [
         {
@@ -120,7 +76,7 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2025-02-26",
+      "from_snapshot": "2025-11-06",
       "to_snapshot": "2026-07-01",
       "from": [
         {
@@ -143,117 +99,40 @@
   ],
   "by_roll": {
     "12097809780": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.54,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "12031061000"
         }
       ]
     },
     "12097809785": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.54,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "12031061000"
         }
       ]
     },
     "12031061000": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.54,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "12097809780"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "12097809785"
-        }
-      ]
-    },
-    "12097810045": {
-      "snapshot": "2026-07-01",
-      "type": "subdivision",
-      "confidence": 0.5,
-      "predecessors": [
-        {
-          "snapshot": "2025-02-26",
-          "roll": "12030495000"
-        }
-      ]
-    },
-    "12097810040": {
-      "snapshot": "2026-07-01",
-      "type": "subdivision",
-      "confidence": 0.5,
-      "predecessors": [
-        {
-          "snapshot": "2025-02-26",
-          "roll": "12030495000"
-        }
-      ]
-    },
-    "12030495000": {
-      "snapshot": "2025-02-26",
-      "type": "subdivision",
-      "confidence": 0.5,
-      "predecessors": null,
-      "successors": [
-        {
-          "snapshot": "2026-07-01",
-          "roll": "12097810045"
-        },
-        {
-          "snapshot": "2026-07-01",
-          "roll": "12097810040"
-        }
-      ]
-    },
-    "12097810105": {
-      "snapshot": "2026-07-01",
-      "type": "consolidation",
-      "confidence": 1,
-      "predecessors": [
-        {
-          "snapshot": "2025-02-26",
-          "roll": "12030577000"
-        },
-        {
-          "snapshot": "2025-02-26",
-          "roll": "12030579000"
-        }
-      ]
-    },
-    "12030577000": {
-      "snapshot": "2025-02-26",
-      "type": "consolidation",
-      "confidence": 1,
-      "predecessors": null,
-      "successors": [
-        {
-          "snapshot": "2026-07-01",
-          "roll": "12097810105"
-        }
-      ]
-    },
-    "12030579000": {
-      "snapshot": "2025-02-26",
-      "type": "consolidation",
-      "confidence": 1,
-      "predecessors": null,
-      "successors": [
-        {
-          "snapshot": "2026-07-01",
-          "roll": "12097810105"
         }
       ]
     },
@@ -263,7 +142,7 @@
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "12030351500"
         }
       ]
@@ -274,13 +153,13 @@
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "12030351500"
         }
       ]
     },
     "12030351500": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": null,
@@ -301,7 +180,7 @@
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "12030396000"
         }
       ]
@@ -312,13 +191,13 @@
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "12030396000"
         }
       ]
     },
     "12030396000": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": null,
@@ -339,7 +218,7 @@
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "12020378000"
         }
       ]
@@ -350,13 +229,13 @@
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "12020378000"
         }
       ]
     },
     "12020378000": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": null,

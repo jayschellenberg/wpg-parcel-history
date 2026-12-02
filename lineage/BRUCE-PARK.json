@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "layer": "assessment",
+  "key_field": "roll_number",
+  "neighbourhood": "Bruce Park",
+  "slug": "BRUCE-PARK",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "replacement",
+      "from_snapshot": "2024-12-12",
+      "to_snapshot": "2025-04-23",
+      "from": [
+        {
+          "area_sqft": 5329,
+          "roll": "07001692000"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 4829,
+          "roll": "07569139505"
+        }
+      ],
+      "confidence": 0.91
+    },
+    {
+      "type": "replacement",
+      "from_snapshot": "2024-12-12",
+      "to_snapshot": "2025-04-23",
+      "from": [
+        {
+          "area_sqft": 5509,
+          "roll": "07001691000"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 6009,
+          "roll": "07569139510"
+        }
+      ],
+      "confidence": 1
+    }
+  ],
+  "by_roll": {
+    "07569139505": {
+      "snapshot": "2025-04-23",
+      "type": "replacement",
+      "confidence": 0.91,
+      "predecessors": [
+        {
+          "snapshot": "2024-12-12",
+          "roll": "07001692000"
+        }
+      ]
+    },
+    "07001692000": {
+      "snapshot": "2024-12-12",
+      "type": "replacement",
+      "confidence": 0.91,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2025-04-23",
+          "roll": "07569139505"
+        }
+      ]
+    },
+    "07569139510": {
+      "snapshot": "2025-04-23",
+      "type": "replacement",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2024-12-12",
+          "roll": "07001691000"
+        }
+      ]
+    },
+    "07001691000": {
+      "snapshot": "2024-12-12",
+      "type": "replacement",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2025-04-23",
+          "roll": "07569139510"
+        }
+      ]
+    }
+  }
+}

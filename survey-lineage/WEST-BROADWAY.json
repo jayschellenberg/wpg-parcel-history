@@ -4,8 +4,8 @@
   "key_field": "id",
   "neighbourhood": "West Broadway",
   "slug": "WEST-BROADWAY",
-  "snapshots": ["2025-03-14", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
@@ -117,6 +117,62 @@
         }
       ],
       "confidence": 1
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 4357,
+          "survey_id": "340704"
+        },
+        {
+          "area_sqft": 6536,
+          "survey_id": "340706"
+        },
+        {
+          "area_sqft": 5473,
+          "survey_id": "340707"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 16367,
+          "survey_id": "658742"
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 9244,
+          "survey_id": "340614"
+        },
+        {
+          "area_sqft": 5475,
+          "survey_id": "340708"
+        },
+        {
+          "area_sqft": 6537,
+          "survey_id": "340709"
+        },
+        {
+          "area_sqft": 4358,
+          "survey_id": "340710"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 24684,
+          "survey_id": "658743"
+        }
+      ],
+      "confidence": 0.89
     }
   ],
   "by_survey_id": {
@@ -410,6 +466,132 @@
         {
           "snapshot": "2026-07-01",
           "survey_id": "655176"
+        }
+      ]
+    },
+    "658742": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "340704"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "340706"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "340707"
+        }
+      ]
+    },
+    "340704": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658742"
+        }
+      ]
+    },
+    "340706": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658742"
+        }
+      ]
+    },
+    "340707": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658742"
+        }
+      ]
+    },
+    "658743": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 0.89,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "340614"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "340708"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "340709"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "340710"
+        }
+      ]
+    },
+    "340614": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 0.89,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658743"
+        }
+      ]
+    },
+    "340708": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 0.89,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658743"
+        }
+      ]
+    },
+    "340709": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 0.89,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658743"
+        }
+      ]
+    },
+    "340710": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 0.89,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658743"
         }
       ]
     }

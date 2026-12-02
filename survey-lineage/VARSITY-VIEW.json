@@ -4,8 +4,8 @@
   "key_field": "id",
   "neighbourhood": "Varsity View",
   "slug": "VARSITY-VIEW",
-  "snapshots": ["2025-03-14", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
@@ -29,6 +29,40 @@
         }
       ],
       "confidence": 0.5
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 2355,
+          "survey_id": "379627"
+        },
+        {
+          "area_sqft": 10594,
+          "survey_id": "379635"
+        },
+        {
+          "area_sqft": 2354,
+          "survey_id": "379597"
+        },
+        {
+          "area_sqft": 600,
+          "survey_id": "379598"
+        },
+        {
+          "area_sqft": 2355,
+          "survey_id": "379610"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 18258,
+          "survey_id": "658189"
+        }
+      ],
+      "confidence": 1
     }
   ],
   "by_survey_id": {
@@ -67,6 +101,93 @@
         {
           "snapshot": "2026-07-01",
           "survey_id": "655178"
+        }
+      ]
+    },
+    "658189": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "379627"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "379635"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "379597"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "379598"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "379610"
+        }
+      ]
+    },
+    "379627": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658189"
+        }
+      ]
+    },
+    "379635": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658189"
+        }
+      ]
+    },
+    "379597": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658189"
+        }
+      ]
+    },
+    "379598": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658189"
+        }
+      ]
+    },
+    "379610": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658189"
         }
       ]
     }

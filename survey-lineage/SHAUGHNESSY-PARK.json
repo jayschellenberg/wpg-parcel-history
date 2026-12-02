@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "layer": "survey",
+  "key_field": "id",
+  "neighbourhood": "Shaughnessy Park",
+  "slug": "SHAUGHNESSY-PARK",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 3747,
+          "survey_id": "240032"
+        },
+        {
+          "area_sqft": 3634,
+          "survey_id": "240035"
+        },
+        {
+          "area_sqft": 3863,
+          "survey_id": "240045"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 11243,
+          "survey_id": "658186"
+        }
+      ],
+      "confidence": 1
+    }
+  ],
+  "by_survey_id": {
+    "658186": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "240032"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "240035"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "240045"
+        }
+      ]
+    },
+    "240032": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658186"
+        }
+      ]
+    },
+    "240035": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658186"
+        }
+      ]
+    },
+    "240045": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658186"
+        }
+      ]
+    }
+  }
+}

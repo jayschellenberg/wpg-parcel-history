@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "layer": "survey",
+  "key_field": "id",
+  "neighbourhood": "Windsor Park",
+  "slug": "WINDSOR-PARK",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 43028,
+          "survey_id": "380817"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 24410,
+          "survey_id": "659777"
+        },
+        {
+          "area_sqft": 18618,
+          "survey_id": "659778"
+        }
+      ],
+      "confidence": 0.57
+    }
+  ],
+  "by_survey_id": {
+    "659777": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "380817"
+        }
+      ]
+    },
+    "659778": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "380817"
+        }
+      ]
+    },
+    "380817": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.57,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659777"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659778"
+        }
+      ]
+    }
+  }
+}

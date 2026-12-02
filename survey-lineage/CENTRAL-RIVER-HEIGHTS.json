@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "layer": "survey",
+  "key_field": "id",
+  "neighbourhood": "Central River Heights",
+  "slug": "CENTRAL-RIVER-HEIGHTS",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 5231,
+          "survey_id": "387527"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 2615,
+          "survey_id": "658200"
+        },
+        {
+          "area_sqft": 2615,
+          "survey_id": "658199"
+        }
+      ],
+      "confidence": 0.5
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 1939,
+          "survey_id": "386754"
+        },
+        {
+          "area_sqft": 2693,
+          "survey_id": "386791"
+        },
+        {
+          "area_sqft": 2693,
+          "survey_id": "386798"
+        },
+        {
+          "area_sqft": 2693,
+          "survey_id": "386760"
+        },
+        {
+          "area_sqft": 2693,
+          "survey_id": "386772"
+        },
+        {
+          "area_sqft": 2693,
+          "survey_id": "386780"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 15404,
+          "survey_id": "659547"
+        }
+      ],
+      "confidence": 1
+    }
+  ],
+  "by_survey_id": {
+    "658200": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.5,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "387527"
+        }
+      ]
+    },
+    "658199": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.5,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "387527"
+        }
+      ]
+    },
+    "387527": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.5,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658200"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658199"
+        }
+      ]
+    },
+    "659547": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "386754"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "386791"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "386798"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "386760"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "386772"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "386780"
+        }
+      ]
+    },
+    "386754": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659547"
+        }
+      ]
+    },
+    "386791": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659547"
+        }
+      ]
+    },
+    "386798": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659547"
+        }
+      ]
+    },
+    "386760": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659547"
+        }
+      ]
+    },
+    "386772": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659547"
+        }
+      ]
+    },
+    "386780": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659547"
+        }
+      ]
+    }
+  }
+}

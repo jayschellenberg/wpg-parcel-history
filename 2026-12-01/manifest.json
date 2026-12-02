@@ -1,0 +1,1248 @@
+{
+  "schema": 2,
+  "snapshot_id": "2026-12-01",
+  "generated": "2026-12-02T17:13:25-0500",
+  "generator": {
+    "script": "build_historical_shards.R",
+    "commit": "4675965",
+    "crs": "EPSG:4326",
+    "shard_key": "official Winnipeg neighbourhood (representative-point-in-polygon)",
+    "simplify_tolerance_deg": 3e-05,
+    "simplify_min_area_m2": 10000,
+    "geometry_note": "Display geometry: lots < 1 ha kept exact; larger parcels simplified ~2-3 m. NOT survey-accurate — resolve boundary/area evidence to the archived source-of-record (layers[].source_file / sha256)."
+  },
+  "disclaimer": "Historical assessment + survey overlays are an investigative aid as of the source date; verify against the registered plan / title / by-law and the current winnipegassessment.com record. Not a legal survey or determination.",
+  "layers": {
+    "parcels": {
+      "source_file": "AssessmentParcels_20261201.gpkg",
+      "source_date": "2026-12-01",
+      "retrieved_at": "2026-12-01T03:30:26-0500",
+      "retrieved_at_inferred": false,
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "sha256": "ceaf707c3b1205fcd9195e4c8171944b3318d8e1aa0d50562445498dc0ae4d43",
+      "bytes": 231841792,
+      "source_url": "https://data.winnipeg.ca/resource/d4mq-wa44",
+      "license": "City of Winnipeg Open Data — verify current terms",
+      "neighbourhoods": 237,
+      "features": 245292
+    },
+    "survey": {
+      "source_file": "SurveyParcels_20261201.gpkg",
+      "source_date": "2026-12-01",
+      "retrieved_at": "2026-12-01T03:30:28-0500",
+      "retrieved_at_inferred": false,
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "sha256": "c07b538abb6b29d0bc0945d123745bc87fed9bf0be6f84899998a084ef6d4849",
+      "bytes": 489287680,
+      "source_url": "https://data.winnipeg.ca/resource/sjjm-nj47",
+      "license": "City of Winnipeg Open Data — verify current terms",
+      "neighbourhoods": 238,
+      "features": 262957
+    },
+    "zoning": {
+      "source_file": "Zoning_20261201.gpkg",
+      "source_date": "2026-12-01",
+      "retrieved_at": "2026-12-01T03:30:25-0500",
+      "retrieved_at_inferred": false,
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "sha256": "7b6460c445fc72a71ea65116acd7fab59a22c4d052cd7753c6d69a6687391fe4",
+      "bytes": 25948160,
+      "source_url": "https://data.winnipeg.ca/resource/dxrp-w6re",
+      "license": "City of Winnipeg Open Data — verify current terms",
+      "neighbourhoods": null,
+      "features": 18532
+    }
+  },
+  "neighbourhoods": {
+    "WILKES-SOUTH": {
+      "name": "Wilkes South",
+      "parcels": 509,
+      "survey": 611
+    },
+    "VIALOUX": {
+      "name": "Vialoux",
+      "parcels": 298,
+      "survey": 382
+    },
+    "ASSINIBOINE-PARK": {
+      "name": "Assiniboine Park",
+      "parcels": 8,
+      "survey": 230
+    },
+    "ELMHURST": {
+      "name": "Elmhurst",
+      "parcels": 1704,
+      "survey": 1685
+    },
+    "VARSITY-VIEW": {
+      "name": "Varsity View",
+      "parcels": 1000,
+      "survey": 1387
+    },
+    "RIDGEWOOD-SOUTH": {
+      "name": "Ridgewood South",
+      "parcels": 967,
+      "survey": 1007
+    },
+    "BETSWORTH": {
+      "name": "Betsworth",
+      "parcels": 1714,
+      "survey": 1789
+    },
+    "MARLTON": {
+      "name": "Marlton",
+      "parcels": 332,
+      "survey": 250
+    },
+    "RIDGEDALE": {
+      "name": "Ridgedale",
+      "parcels": 292,
+      "survey": 307
+    },
+    "ERIC-COY": {
+      "name": "Eric Coy",
+      "parcels": 1024,
+      "survey": 995
+    },
+    "ROBLIN-PARK": {
+      "name": "Roblin Park",
+      "parcels": 404,
+      "survey": 417
+    },
+    "SOUTHBOINE": {
+      "name": "Southboine",
+      "parcels": 355,
+      "survey": 319
+    },
+    "WESTDALE": {
+      "name": "Westdale",
+      "parcels": 1690,
+      "survey": 1492
+    },
+    "RIVER-WEST-PARK": {
+      "name": "River West Park",
+      "parcels": 506,
+      "survey": 533
+    },
+    "WEST-PERIMETER-SOUTH": {
+      "name": "West Perimeter South",
+      "parcels": 1,
+      "survey": 50
+    },
+    "CHALMERS": {
+      "name": "Chalmers",
+      "parcels": 3151,
+      "survey": 3887
+    },
+    "KILDONAN-DRIVE": {
+      "name": "Kildonan Drive",
+      "parcels": 1606,
+      "survey": 1807
+    },
+    "MUNROE-WEST": {
+      "name": "Munroe West",
+      "parcels": 1209,
+      "survey": 1317
+    },
+    "ROSSMERE-B": {
+      "name": "Rossmere-B",
+      "parcels": 1635,
+      "survey": 2054
+    },
+    "ROSSMERE-A": {
+      "name": "Rossmere-A",
+      "parcels": 3534,
+      "survey": 3800
+    },
+    "MUNROE-EAST": {
+      "name": "Munroe East",
+      "parcels": 2315,
+      "survey": 2965
+    },
+    "VALLEY-GARDENS": {
+      "name": "Valley Gardens",
+      "parcels": 2234,
+      "survey": 2188
+    },
+    "PERRAULT": {
+      "name": "Perrault",
+      "parcels": 46,
+      "survey": 59
+    },
+    "TRAPPISTES": {
+      "name": "Trappistes",
+      "parcels": 44,
+      "survey": 70
+    },
+    "ST-NORBERT": {
+      "name": "St. Norbert",
+      "parcels": 769,
+      "survey": 569
+    },
+    "LA-BARRIERE": {
+      "name": "La Barriere",
+      "parcels": 21,
+      "survey": 46
+    },
+    "PARC-LA-SALLE": {
+      "name": "Parc La Salle",
+      "parcels": 825,
+      "survey": 845
+    },
+    "RICHMOND-LAKES": {
+      "name": "Richmond Lakes",
+      "parcels": 627,
+      "survey": 636
+    },
+    "TURNBULL-DRIVE": {
+      "name": "Turnbull Drive",
+      "parcels": 57,
+      "survey": 74
+    },
+    "CLOUTIER-DRIVE": {
+      "name": "Cloutier Drive",
+      "parcels": 165,
+      "survey": 92
+    },
+    "FORT-RICHMOND": {
+      "name": "Fort Richmond",
+      "parcels": 3441,
+      "survey": 3037
+    },
+    "UNIVERSITY": {
+      "name": "University",
+      "parcels": 64,
+      "survey": 65
+    },
+    "MONTCALM": {
+      "name": "Montcalm",
+      "parcels": 468,
+      "survey": 166
+    },
+    "AGASSIZ": {
+      "name": "Agassiz",
+      "parcels": 190,
+      "survey": 227
+    },
+    "PEMBINA-STRIP": {
+      "name": "Pembina Strip",
+      "parcels": 535,
+      "survey": 70
+    },
+    "RICHMOND-WEST": {
+      "name": "Richmond West",
+      "parcels": 2448,
+      "survey": 2267
+    },
+    "FAIRFIELD-PARK": {
+      "name": "Fairfield Park",
+      "parcels": 1110,
+      "survey": 795
+    },
+    "WAVERLEY-WEST-B": {
+      "name": "Waverley West B",
+      "parcels": 553,
+      "survey": 825
+    },
+    "WEST-FORT-GARRY-INDUSTRIAL": {
+      "name": "West Fort Garry Industrial",
+      "parcels": 96,
+      "survey": 146
+    },
+    "BRIDGWATER-TRAILS": {
+      "name": "Bridgwater Trails",
+      "parcels": 1325,
+      "survey": 1338
+    },
+    "WAVERLEY-HEIGHTS": {
+      "name": "Waverley Heights",
+      "parcels": 1794,
+      "survey": 1683
+    },
+    "BRIDGWATER-LAKES": {
+      "name": "Bridgwater Lakes",
+      "parcels": 1275,
+      "survey": 1306
+    },
+    "CHEVRIER": {
+      "name": "Chevrier",
+      "parcels": 288,
+      "survey": 431
+    },
+    "WHYTE-RIDGE": {
+      "name": "Whyte Ridge",
+      "parcels": 2430,
+      "survey": 2536
+    },
+    "MAYBANK": {
+      "name": "Maybank",
+      "parcels": 988,
+      "survey": 1216
+    },
+    "LINDEN-RIDGE": {
+      "name": "Linden Ridge",
+      "parcels": 495,
+      "survey": 427
+    },
+    "BEAUMONT": {
+      "name": "Beaumont",
+      "parcels": 977,
+      "survey": 1417
+    },
+    "BUFFALO": {
+      "name": "Buffalo",
+      "parcels": 73,
+      "survey": 194
+    },
+    "CRESCENT-PARK": {
+      "name": "Crescent Park",
+      "parcels": 908,
+      "survey": 971
+    },
+    "WILDWOOD": {
+      "name": "Wildwood",
+      "parcels": 444,
+      "survey": 496
+    },
+    "POINT-ROAD": {
+      "name": "Point Road",
+      "parcels": 792,
+      "survey": 833
+    },
+    "LORD-ROBERTS": {
+      "name": "Lord Roberts",
+      "parcels": 2226,
+      "survey": 2610
+    },
+    "BRIDGWATER-FOREST": {
+      "name": "Bridgwater Forest",
+      "parcels": 1587,
+      "survey": 1277
+    },
+    "SOUTH-POINTE": {
+      "name": "South Pointe",
+      "parcels": 1871,
+      "survey": 2030
+    },
+    "BRIDGWATER-CENTRE": {
+      "name": "Bridgwater Centre",
+      "parcels": 607,
+      "survey": 292
+    },
+    "PRAIRIE-POINTE": {
+      "name": "Prairie Pointe",
+      "parcels": 1995,
+      "survey": 2332
+    },
+    "RIVER-EAST": {
+      "name": "River East",
+      "parcels": 3115,
+      "survey": 3580
+    },
+    "VALHALLA": {
+      "name": "Valhalla",
+      "parcels": 617,
+      "survey": 83
+    },
+    "SPRINGFIELD-NORTH": {
+      "name": "Springfield North",
+      "parcels": 2129,
+      "survey": 2092
+    },
+    "MCLEOD-INDUSTRIAL": {
+      "name": "McLeod Industrial",
+      "parcels": 53,
+      "survey": 89
+    },
+    "SPRINGFIELD-SOUTH": {
+      "name": "Springfield South",
+      "parcels": 529,
+      "survey": 545
+    },
+    "KIL-CONA-PARK": {
+      "name": "Kil-Cona Park",
+      "parcels": 138,
+      "survey": 139
+    },
+    "NORTH-TRANSCONA-YARDS": {
+      "name": "North Transcona Yards",
+      "parcels": 11,
+      "survey": 124
+    },
+    "KILDONAN-CROSSING": {
+      "name": "Kildonan Crossing",
+      "parcels": 23,
+      "survey": 46
+    },
+    "PEGUIS": {
+      "name": "Peguis",
+      "parcels": 3060,
+      "survey": 2789
+    },
+    "MEADOWS": {
+      "name": "Meadows",
+      "parcels": 2228,
+      "survey": 2117
+    },
+    "GRASSIE": {
+      "name": "Grassie",
+      "parcels": 1416,
+      "survey": 1411
+    },
+    "EAGLEMERE": {
+      "name": "Eaglemere",
+      "parcels": 618,
+      "survey": 457
+    },
+    "REGENT": {
+      "name": "Regent",
+      "parcels": 110,
+      "survey": 153
+    },
+    "TEMPLETON-SINCLAIR": {
+      "name": "Templeton-Sinclair",
+      "parcels": 1851,
+      "survey": 1815
+    },
+    "RIVERBEND": {
+      "name": "Riverbend",
+      "parcels": 1837,
+      "survey": 2115
+    },
+    "RIVERGROVE": {
+      "name": "Rivergrove",
+      "parcels": 622,
+      "survey": 680
+    },
+    "WEST-KILDONAN-INDUSTRIAL": {
+      "name": "West Kildonan Industrial",
+      "parcels": 958,
+      "survey": 989
+    },
+    "ROSSER-OLD-KILDONAN": {
+      "name": "Rosser-Old Kildonan",
+      "parcels": 1390,
+      "survey": 1658
+    },
+    "LEILA-MCPHILLIPS-TRIANGLE": {
+      "name": "Leila-McPhillips Triangle",
+      "parcels": 1006,
+      "survey": 650
+    },
+    "THE-MAPLES": {
+      "name": "The Maples",
+      "parcels": 3427,
+      "survey": 3186
+    },
+    "LEILA-NORTH": {
+      "name": "Leila North",
+      "parcels": 816,
+      "survey": 657
+    },
+    "AMBER-TRAILS": {
+      "name": "Amber Trails",
+      "parcels": 2197,
+      "survey": 2229
+    },
+    "MANDALAY-WEST": {
+      "name": "Mandalay West",
+      "parcels": 1707,
+      "survey": 1639
+    },
+    "ST-VITAL-PERIMETER-SOUTH": {
+      "name": "St. Vital Perimeter South",
+      "parcels": 804,
+      "survey": 843
+    },
+    "SOUTHLAND-PARK": {
+      "name": "Southland Park",
+      "parcels": 458,
+      "survey": 697
+    },
+    "ISLAND-LAKES": {
+      "name": "Island Lakes",
+      "parcels": 2294,
+      "survey": 2279
+    },
+    "SOUTHDALE": {
+      "name": "Southdale",
+      "parcels": 1996,
+      "survey": 2036
+    },
+    "NIAKWA-PLACE": {
+      "name": "Niakwa Place",
+      "parcels": 774,
+      "survey": 749
+    },
+    "ROYALWOOD": {
+      "name": "Royalwood",
+      "parcels": 1767,
+      "survey": 1777
+    },
+    "SAGE-CREEK": {
+      "name": "Sage Creek",
+      "parcels": 3352,
+      "survey": 3324
+    },
+    "THE-MINT": {
+      "name": "The Mint",
+      "parcels": 3,
+      "survey": 8
+    },
+    "WINDSOR-PARK": {
+      "name": "Windsor Park",
+      "parcels": 3424,
+      "survey": 3415
+    },
+    "MAGINOT": {
+      "name": "Maginot",
+      "parcels": 501,
+      "survey": 511
+    },
+    "STOCK-YARDS": {
+      "name": "Stock Yards",
+      "parcels": 247,
+      "survey": 368
+    },
+    "ARCHWOOD": {
+      "name": "Archwood",
+      "parcels": 391,
+      "survey": 586
+    },
+    "NIAKWA-PARK": {
+      "name": "Niakwa Park",
+      "parcels": 165,
+      "survey": 170
+    },
+    "SYMINGTON-YARDS": {
+      "name": "Symington Yards",
+      "parcels": 41,
+      "survey": 81
+    },
+    "MISSION-INDUSTRIAL": {
+      "name": "Mission Industrial",
+      "parcels": 276,
+      "survey": 667
+    },
+    "DUFRESNE": {
+      "name": "Dufresne",
+      "parcels": 194,
+      "survey": 230
+    },
+    "HOLDEN": {
+      "name": "Holden",
+      "parcels": 92,
+      "survey": 198
+    },
+    "NORTH-ST-BONIFACE": {
+      "name": "North St. Boniface",
+      "parcels": 1026,
+      "survey": 823
+    },
+    "TISSOT": {
+      "name": "Tissot",
+      "parcels": 62,
+      "survey": 86
+    },
+    "TRANSCONA-SOUTH": {
+      "name": "Transcona South",
+      "parcels": 340,
+      "survey": 1307
+    },
+    "ST-BONIFACE-INDUSTRIAL-PARK": {
+      "name": "St. Boniface Industrial Park",
+      "parcels": 479,
+      "survey": 554
+    },
+    "DUGALD": {
+      "name": "Dugald",
+      "parcels": 78,
+      "survey": 82
+    },
+    "TYNE-TEES": {
+      "name": "Tyne-Tees",
+      "parcels": 100,
+      "survey": 189
+    },
+    "CENTRAL-ST-BONIFACE": {
+      "name": "Central St. Boniface",
+      "parcels": 1672,
+      "survey": 1606
+    },
+    "NORWOOD-EAST": {
+      "name": "Norwood East",
+      "parcels": 1583,
+      "survey": 1740
+    },
+    "NORWOOD-WEST": {
+      "name": "Norwood West",
+      "parcels": 1153,
+      "survey": 1128
+    },
+    "DAKOTA-CROSSING": {
+      "name": "Dakota Crossing",
+      "parcels": 4370,
+      "survey": 3464
+    },
+    "FRAIPONT": {
+      "name": "Fraipont",
+      "parcels": 1254,
+      "survey": 1282
+    },
+    "BRUCE-PARK": {
+      "name": "Bruce Park",
+      "parcels": 720,
+      "survey": 767
+    },
+    "KING-EDWARD": {
+      "name": "King Edward",
+      "parcels": 2677,
+      "survey": 3385
+    },
+    "ST-JAMES-INDUSTRIAL": {
+      "name": "St. James Industrial",
+      "parcels": 519,
+      "survey": 1161
+    },
+    "KENSINGTON": {
+      "name": "Kensington",
+      "parcels": 135,
+      "survey": 157
+    },
+    "POLO-PARK": {
+      "name": "Polo Park",
+      "parcels": 54,
+      "survey": 170
+    },
+    "WEST-WOLSELEY": {
+      "name": "West Wolseley",
+      "parcels": 124,
+      "survey": 146
+    },
+    "AIRPORT": {
+      "name": "Airport",
+      "parcels": 115,
+      "survey": 258
+    },
+    "DEER-LODGE": {
+      "name": "Deer Lodge",
+      "parcels": 1578,
+      "survey": 2104
+    },
+    "BIRCHWOOD": {
+      "name": "Birchwood",
+      "parcels": 384,
+      "survey": 418
+    },
+    "SILVER-HEIGHTS": {
+      "name": "Silver Heights",
+      "parcels": 1732,
+      "survey": 1841
+    },
+    "JAMESWOOD": {
+      "name": "Jameswood",
+      "parcels": 445,
+      "survey": 548
+    },
+    "WOODHAVEN": {
+      "name": "Woodhaven",
+      "parcels": 355,
+      "survey": 386
+    },
+    "KIRKFIELD": {
+      "name": "Kirkfield",
+      "parcels": 990,
+      "survey": 989
+    },
+    "BOOTH": {
+      "name": "Booth",
+      "parcels": 1289,
+      "survey": 1274
+    },
+    "MURRAY-INDUSTRIAL-PARK": {
+      "name": "Murray Industrial Park",
+      "parcels": 39,
+      "survey": 98
+    },
+    "BROOKLANDS": {
+      "name": "Brooklands",
+      "parcels": 1186,
+      "survey": 1734
+    },
+    "OAK-POINT-HIGHWAY": {
+      "name": "Oak Point Highway",
+      "parcels": 146,
+      "survey": 197
+    },
+    "OMANDS-CREEK-INDUSTRIAL": {
+      "name": "Omand's Creek Industrial",
+      "parcels": 104,
+      "survey": 263
+    },
+    "TYNDALL-PARK": {
+      "name": "Tyndall Park",
+      "parcels": 3606,
+      "survey": 4003
+    },
+    "SASKATCHEWAN-NORTH": {
+      "name": "Saskatchewan North",
+      "parcels": 67,
+      "survey": 146
+    },
+    "ASSINIBOIA-DOWNS": {
+      "name": "Assiniboia Downs",
+      "parcels": 273,
+      "survey": 324
+    },
+    "GLENDALE": {
+      "name": "Glendale",
+      "parcels": 246,
+      "survey": 333
+    },
+    "BUCHANAN": {
+      "name": "Buchanan",
+      "parcels": 1170,
+      "survey": 1365
+    },
+    "CRESTVIEW": {
+      "name": "Crestview",
+      "parcels": 2692,
+      "survey": 2631
+    },
+    "STURGEON-CREEK": {
+      "name": "Sturgeon Creek",
+      "parcels": 1125,
+      "survey": 1008
+    },
+    "HERITAGE-PARK": {
+      "name": "Heritage Park",
+      "parcels": 1561,
+      "survey": 979
+    },
+    "WESTWOOD": {
+      "name": "Westwood",
+      "parcels": 2622,
+      "survey": 2979
+    },
+    "GLENWOOD": {
+      "name": "Glenwood",
+      "parcels": 1893,
+      "survey": 2684
+    },
+    "ELM-PARK": {
+      "name": "Elm Park",
+      "parcels": 683,
+      "survey": 805
+    },
+    "VARENNES": {
+      "name": "Varennes",
+      "parcels": 487,
+      "survey": 558
+    },
+    "KINGSTON-CRESCENT": {
+      "name": "Kingston Crescent",
+      "parcels": 388,
+      "survey": 316
+    },
+    "NORBERRY": {
+      "name": "Norberry",
+      "parcels": 558,
+      "survey": 623
+    },
+    "ST-GEORGE": {
+      "name": "St. George",
+      "parcels": 1181,
+      "survey": 1390
+    },
+    "ALPINE-PLACE": {
+      "name": "Alpine Place",
+      "parcels": 148,
+      "survey": 72
+    },
+    "VICTORIA-CRESCENT": {
+      "name": "Victoria Crescent",
+      "parcels": 242,
+      "survey": 304
+    },
+    "LAVALEE": {
+      "name": "Lavalee",
+      "parcels": 357,
+      "survey": 345
+    },
+    "WORTHINGTON": {
+      "name": "Worthington",
+      "parcels": 1200,
+      "survey": 1607
+    },
+    "PULBERRY": {
+      "name": "Pulberry",
+      "parcels": 1605,
+      "survey": 1475
+    },
+    "MINNETONKA": {
+      "name": "Minnetonka",
+      "parcels": 1610,
+      "survey": 1867
+    },
+    "MEADOWOOD": {
+      "name": "Meadowood",
+      "parcels": 1916,
+      "survey": 2022
+    },
+    "ST-VITAL-CENTRE": {
+      "name": "St. Vital Centre",
+      "parcels": 10,
+      "survey": 44
+    },
+    "VISTA": {
+      "name": "Vista",
+      "parcels": 542,
+      "survey": 666
+    },
+    "RIVER-PARK-SOUTH": {
+      "name": "River Park South",
+      "parcels": 4797,
+      "survey": 3989
+    },
+    "NORMAND-PARK": {
+      "name": "Normand Park",
+      "parcels": 513,
+      "survey": 482
+    },
+    "MAPLE-GROVE-PARK": {
+      "name": "Maple Grove Park",
+      "parcels": 2,
+      "survey": 32
+    },
+    "MELROSE": {
+      "name": "Melrose",
+      "parcels": 869,
+      "survey": 943
+    },
+    "VICTORIA-WEST": {
+      "name": "Victoria West",
+      "parcels": 1145,
+      "survey": 1577
+    },
+    "KERN-PARK": {
+      "name": "Kern Park",
+      "parcels": 684,
+      "survey": 912
+    },
+    "KILDARE-REDONDA": {
+      "name": "Kildare-Redonda",
+      "parcels": 2285,
+      "survey": 2404
+    },
+    "CANTERBURY-PARK": {
+      "name": "Canterbury Park",
+      "parcels": 3085,
+      "survey": 2995
+    },
+    "GRIFFIN": {
+      "name": "Griffin",
+      "parcels": 31,
+      "survey": 47
+    },
+    "TRANSCONA-NORTH": {
+      "name": "Transcona North",
+      "parcels": 667,
+      "survey": 695
+    },
+    "RADISSON": {
+      "name": "Radisson",
+      "parcels": 1371,
+      "survey": 1893
+    },
+    "MISSION-GARDENS": {
+      "name": "Mission Gardens",
+      "parcels": 1444,
+      "survey": 1595
+    },
+    "TRANSCONA-YARDS": {
+      "name": "Transcona Yards",
+      "parcels": 36,
+      "survey": 47
+    },
+    "TUXEDO-INDUSTRIAL": {
+      "name": "Tuxedo Industrial",
+      "parcels": 217,
+      "survey": 185
+    },
+    "LINDEN-WOODS": {
+      "name": "Linden Woods",
+      "parcels": 3467,
+      "survey": 2826
+    },
+    "BROCKVILLE": {
+      "name": "Brockville",
+      "parcels": 317,
+      "survey": 278
+    },
+    "SOUTH-TUXEDO": {
+      "name": "South Tuxedo",
+      "parcels": 1564,
+      "survey": 881
+    },
+    "TUXEDO": {
+      "name": "Tuxedo",
+      "parcels": 741,
+      "survey": 1059
+    },
+    "OLD-TUXEDO": {
+      "name": "Old Tuxedo",
+      "parcels": 405,
+      "survey": 436
+    },
+    "EDGELAND": {
+      "name": "Edgeland",
+      "parcels": 332,
+      "survey": 103
+    },
+    "SEVEN-OAKS": {
+      "name": "Seven Oaks",
+      "parcels": 1294,
+      "survey": 1714
+    },
+    "JEFFERSON": {
+      "name": "Jefferson",
+      "parcels": 2915,
+      "survey": 3461
+    },
+    "MARGARET-PARK": {
+      "name": "Margaret Park",
+      "parcels": 713,
+      "survey": 769
+    },
+    "KILDONAN-PARK": {
+      "name": "Kildonan Park",
+      "parcels": 3,
+      "survey": 286
+    },
+    "GARDEN-CITY": {
+      "name": "Garden City",
+      "parcels": 2056,
+      "survey": 2152
+    },
+    "SOUTH-PORTAGE": {
+      "name": "South Portage",
+      "parcels": 244,
+      "survey": 620
+    },
+    "LEGISLATURE": {
+      "name": "Legislature",
+      "parcels": 27,
+      "survey": 69
+    },
+    "RIVERVIEW": {
+      "name": "Riverview",
+      "parcels": 1711,
+      "survey": 1786
+    },
+    "PARKER": {
+      "name": "Parker",
+      "parcels": 37,
+      "survey": 625
+    },
+    "GRANT-PARK": {
+      "name": "Grant Park",
+      "parcels": 629,
+      "survey": 795
+    },
+    "EBBY-WENTWORTH": {
+      "name": "Ebby-Wentworth",
+      "parcels": 343,
+      "survey": 537
+    },
+    "EARL-GREY": {
+      "name": "Earl Grey",
+      "parcels": 1545,
+      "survey": 1888
+    },
+    "ROCKWOOD": {
+      "name": "Rockwood",
+      "parcels": 1299,
+      "survey": 1453
+    },
+    "RIVER-OSBORNE": {
+      "name": "River-Osborne",
+      "parcels": 854,
+      "survey": 654
+    },
+    "MCMILLAN": {
+      "name": "McMillan",
+      "parcels": 1191,
+      "survey": 749
+    },
+    "ROSLYN": {
+      "name": "Roslyn",
+      "parcels": 1557,
+      "survey": 112
+    },
+    "CRESCENTWOOD": {
+      "name": "Crescentwood",
+      "parcels": 1053,
+      "survey": 1169
+    },
+    "WELLINGTON-CRESCENT": {
+      "name": "Wellington Crescent",
+      "parcels": 626,
+      "survey": 736
+    },
+    "SOUTH-RIVER-HEIGHTS": {
+      "name": "South River Heights",
+      "parcels": 991,
+      "survey": 1204
+    },
+    "CENTRAL-RIVER-HEIGHTS": {
+      "name": "Central River Heights",
+      "parcels": 1273,
+      "survey": 1539
+    },
+    "NORTH-RIVER-HEIGHTS": {
+      "name": "North River Heights",
+      "parcels": 2228,
+      "survey": 2435
+    },
+    "SIR-JOHN-FRANKLIN": {
+      "name": "Sir John Franklin",
+      "parcels": 1192,
+      "survey": 1612
+    },
+    "MATHERS": {
+      "name": "Mathers",
+      "parcels": 1095,
+      "survey": 578
+    },
+    "J-B-MITCHELL": {
+      "name": "J. B. Mitchell",
+      "parcels": 655,
+      "survey": 585
+    },
+    "WOLSELEY": {
+      "name": "Wolseley",
+      "parcels": 2670,
+      "survey": 2902
+    },
+    "WEST-BROADWAY": {
+      "name": "West Broadway",
+      "parcels": 696,
+      "survey": 866
+    },
+    "COLONY": {
+      "name": "Colony",
+      "parcels": 46,
+      "survey": 122
+    },
+    "ARMSTRONG-POINT": {
+      "name": "Armstrong Point",
+      "parcels": 126,
+      "survey": 145
+    },
+    "THE-FORKS": {
+      "name": "The Forks",
+      "parcels": 59,
+      "survey": 136
+    },
+    "PORTAGE-MAIN": {
+      "name": "Portage & Main",
+      "parcels": 50,
+      "survey": 220
+    },
+    "BROADWAY-ASSINIBOINE": {
+      "name": "Broadway-Assiniboine",
+      "parcels": 592,
+      "survey": 272
+    },
+    "MINTO": {
+      "name": "Minto",
+      "parcels": 2300,
+      "survey": 2598
+    },
+    "SARGENT-PARK": {
+      "name": "Sargent Park",
+      "parcels": 2288,
+      "survey": 2779
+    },
+    "ST-MATTHEWS": {
+      "name": "St. Matthews",
+      "parcels": 1721,
+      "survey": 1917
+    },
+    "DANIEL-MCINTYRE": {
+      "name": "Daniel McIntyre",
+      "parcels": 2533,
+      "survey": 2992
+    },
+    "SPENCE": {
+      "name": "Spence",
+      "parcels": 789,
+      "survey": 946
+    },
+    "CENTRAL-PARK": {
+      "name": "Central Park",
+      "parcels": 523,
+      "survey": 249
+    },
+    "WEST-ALEXANDER": {
+      "name": "West Alexander",
+      "parcels": 1193,
+      "survey": 1968
+    },
+    "PORTAGE-ELLICE": {
+      "name": "Portage-Ellice",
+      "parcels": 248,
+      "survey": 143
+    },
+    "EXCHANGE-DISTRICT": {
+      "name": "Exchange District",
+      "parcels": 661,
+      "survey": 374
+    },
+    "PACIFIC-INDUSTRIAL": {
+      "name": "Pacific Industrial",
+      "parcels": 86,
+      "survey": 192
+    },
+    "WESTON": {
+      "name": "Weston",
+      "parcels": 1885,
+      "survey": 2701
+    },
+    "LOGAN-CPR": {
+      "name": "Logan-C.P.R.",
+      "parcels": 237,
+      "survey": 802
+    },
+    "CIVIC-CENTRE": {
+      "name": "Civic Centre",
+      "parcels": 186,
+      "survey": 163
+    },
+    "CENTENNIAL": {
+      "name": "Centennial",
+      "parcels": 592,
+      "survey": 957
+    },
+    "CHINA-TOWN": {
+      "name": "China Town",
+      "parcels": 45,
+      "survey": 71
+    },
+    "SOUTH-POINT-DOUGLAS": {
+      "name": "South Point Douglas",
+      "parcels": 263,
+      "survey": 484
+    },
+    "NORTH-POINT-DOUGLAS": {
+      "name": "North Point Douglas",
+      "parcels": 854,
+      "survey": 1208
+    },
+    "LORD-SELKIRK-PARK": {
+      "name": "Lord Selkirk Park",
+      "parcels": 215,
+      "survey": 387
+    },
+    "DUFFERIN-INDUSTRIAL": {
+      "name": "Dufferin Industrial",
+      "parcels": 113,
+      "survey": 195
+    },
+    "DUFFERIN": {
+      "name": "Dufferin",
+      "parcels": 585,
+      "survey": 718
+    },
+    "WESTON-SHOPS": {
+      "name": "Weston Shops",
+      "parcels": 34,
+      "survey": 71
+    },
+    "WILLIAM-WHYTE": {
+      "name": "William Whyte",
+      "parcels": 2088,
+      "survey": 2436
+    },
+    "BURROWS-CENTRAL": {
+      "name": "Burrows Central",
+      "parcels": 1912,
+      "survey": 2221
+    },
+    "SHAUGHNESSY-PARK": {
+      "name": "Shaughnessy Park",
+      "parcels": 914,
+      "survey": 1059
+    },
+    "BURROWS-KEEWATIN": {
+      "name": "Burrows-Keewatin",
+      "parcels": 387,
+      "survey": 458
+    },
+    "INKSTER-INDUSTRIAL-PARK": {
+      "name": "Inkster Industrial Park",
+      "parcels": 233,
+      "survey": 323
+    },
+    "ST-JOHNS": {
+      "name": "St. John's",
+      "parcels": 2523,
+      "survey": 2822
+    },
+    "INKSTER-FARADAY": {
+      "name": "Inkster-Faraday",
+      "parcels": 1494,
+      "survey": 1653
+    },
+    "ST-JOHNS-PARK": {
+      "name": "St. John's Park",
+      "parcels": 200,
+      "survey": 234
+    },
+    "ROBERTSON": {
+      "name": "Robertson",
+      "parcels": 1792,
+      "survey": 2151
+    },
+    "MYNARSKI": {
+      "name": "Mynarski",
+      "parcels": 706,
+      "survey": 436
+    },
+    "LUXTON": {
+      "name": "Luxton",
+      "parcels": 973,
+      "survey": 1059
+    },
+    "GLENELM": {
+      "name": "Glenelm",
+      "parcels": 900,
+      "survey": 985
+    },
+    "TALBOT-GREY": {
+      "name": "Talbot-Grey",
+      "parcels": 947,
+      "survey": 1121
+    },
+    "EAST-ELMWOOD": {
+      "name": "East Elmwood",
+      "parcels": 1218,
+      "survey": 1330
+    },
+    "INKSTER-GARDENS": {
+      "name": "Inkster Gardens",
+      "parcels": 1627,
+      "survey": 1588
+    },
+    "NORTH-INKSTER-INDUSTRIAL": {
+      "name": "North Inkster Industrial",
+      "parcels": 735,
+      "survey": 858
+    },
+    "UNASSIGNED": {
+      "name": "UNASSIGNED",
+      "parcels": 0,
+      "survey": 3
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "layer": "assessment",
+  "key_field": "roll_number",
+  "neighbourhood": "Windsor Park",
+  "slug": "WINDSOR-PARK",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "consolidation",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
+      "from": [
+        {
+          "area_sqft": 61718,
+          "roll": "06093476815"
+        },
+        {
+          "area_sqft": 61718,
+          "roll": "06093476820"
+        },
+        {
+          "area_sqft": 61718,
+          "roll": "06093476825"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 61718,
+          "roll": "06093476810"
+        }
+      ],
+      "confidence": 1
+    }
+  ],
+  "by_roll": {
+    "06093476810": {
+      "snapshot": "2024-12-12",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2024-03-15",
+          "roll": "06093476815"
+        },
+        {
+          "snapshot": "2024-03-15",
+          "roll": "06093476820"
+        },
+        {
+          "snapshot": "2024-03-15",
+          "roll": "06093476825"
+        }
+      ]
+    },
+    "06093476815": {
+      "snapshot": "2024-03-15",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2024-12-12",
+          "roll": "06093476810"
+        }
+      ]
+    },
+    "06093476820": {
+      "snapshot": "2024-03-15",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2024-12-12",
+          "roll": "06093476810"
+        }
+      ]
+    },
+    "06093476825": {
+      "snapshot": "2024-03-15",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2024-12-12",
+          "roll": "06093476810"
+        }
+      ]
+    }
+  }
+}

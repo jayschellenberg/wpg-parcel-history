@@ -4,8 +4,8 @@
   "key_field": "id",
   "neighbourhood": "Melrose",
   "slug": "MELROSE",
-  "snapshots": ["2025-03-14", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
@@ -87,6 +87,50 @@
         }
       ],
       "confidence": 0.67
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 3959,
+          "survey_id": "306229"
+        },
+        {
+          "area_sqft": 3959,
+          "survey_id": "306230"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 7919,
+          "survey_id": "659787"
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 3299,
+          "survey_id": "306049"
+        },
+        {
+          "area_sqft": 3299,
+          "survey_id": "306050"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 6599,
+          "survey_id": "659750"
+        }
+      ],
+      "confidence": 1
     }
   ],
   "by_survey_id": {
@@ -211,6 +255,84 @@
         {
           "snapshot": "2026-07-01",
           "survey_id": "657140"
+        }
+      ]
+    },
+    "659787": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "306229"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "306230"
+        }
+      ]
+    },
+    "306229": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659787"
+        }
+      ]
+    },
+    "306230": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659787"
+        }
+      ]
+    },
+    "659750": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "306049"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "306050"
+        }
+      ]
+    },
+    "306049": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659750"
+        }
+      ]
+    },
+    "306050": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659750"
         }
       ]
     }

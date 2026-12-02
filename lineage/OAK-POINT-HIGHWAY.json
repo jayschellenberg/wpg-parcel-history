@@ -4,14 +4,14 @@
   "key_field": "roll_number",
   "neighbourhood": "Oak Point Highway",
   "slug": "OAK-POINT-HIGHWAY",
-  "snapshots": ["2023-11-13", "2025-02-26", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
       "type": "replacement",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 896258,
@@ -28,8 +28,8 @@
     },
     {
       "type": "replacement",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 237220,
@@ -46,7 +46,7 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2025-02-26",
+      "from_snapshot": "2025-11-06",
       "to_snapshot": "2026-07-01",
       "from": [
         {
@@ -65,51 +65,271 @@
         }
       ],
       "confidence": 0.91
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2025-11-06",
+      "to_snapshot": "2026-07-01",
+      "from": [
+        {
+          "area_sqft": 250670,
+          "roll": "14100132435"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132440"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132445"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132450"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132455"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132460"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132465"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132470"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132475"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132480"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132485"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132490"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132495"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132500"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132505"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132510"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132515"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132520"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132525"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132530"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132535"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132540"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132545"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132550"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132555"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132560"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132565"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132570"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132575"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132580"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132585"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132590"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132595"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132600"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132605"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132610"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132615"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132620"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132625"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132630"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132635"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132640"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132645"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132650"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132655"
+        },
+        {
+          "area_sqft": 250670,
+          "roll": "14100132660"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 250670,
+          "roll": "14100132430"
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 81643,
+          "roll": "14096344400"
+        },
+        {
+          "area_sqft": 380,
+          "roll": "14100133240"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 82023,
+          "roll": "14100133300"
+        }
+      ],
+      "confidence": 1
     }
   ],
   "by_roll": {
     "14100132680": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "replacement",
       "confidence": 0.98,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "14100046000"
         }
       ]
     },
     "14100046000": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "replacement",
       "confidence": 0.98,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "14100132680"
         }
       ]
     },
     "14100132695": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "replacement",
       "confidence": 0.88,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "14096344100"
         }
       ]
     },
     "14096344100": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "replacement",
       "confidence": 0.88,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "14100132695"
         }
       ]
@@ -120,24 +340,30 @@
       "confidence": 0.91,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "14100132675"
         }
       ]
     },
     "14100133240": {
       "snapshot": "2026-07-01",
-      "type": "subdivision",
-      "confidence": 0.91,
+      "type": "consolidation",
+      "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-11-06",
           "roll": "14100132675"
+        }
+      ],
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "roll": "14100133300"
         }
       ]
     },
     "14100132675": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-11-06",
       "type": "subdivision",
       "confidence": 0.91,
       "predecessors": null,
@@ -149,6 +375,776 @@
         {
           "snapshot": "2026-07-01",
           "roll": "14100133240"
+        }
+      ]
+    },
+    "14100132430": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132435"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132440"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132445"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132450"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132455"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132460"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132465"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132470"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132475"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132480"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132485"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132490"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132495"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132500"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132505"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132510"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132515"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132520"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132525"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132530"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132535"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132540"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132545"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132550"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132555"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132560"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132565"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132570"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132575"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132580"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132585"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132590"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132595"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132600"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132605"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132610"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132615"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132620"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132625"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132630"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132635"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132640"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132645"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132650"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132655"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "14100132660"
+        }
+      ]
+    },
+    "14100132435": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132440": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132445": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132450": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132455": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132460": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132465": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132470": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132475": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132480": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132485": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132490": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132495": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132500": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132505": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132510": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132515": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132520": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132525": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132530": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132535": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132540": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132545": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132550": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132555": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132560": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132565": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132570": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132575": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132580": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132585": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132590": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132595": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132600": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132605": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132610": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132615": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132620": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132625": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132630": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132635": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132640": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132645": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132650": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132655": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100132660": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100132430"
+        }
+      ]
+    },
+    "14100133300": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14096344400"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "roll": "14100133240"
+        }
+      ]
+    },
+    "14096344400": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "roll": "14100133300"
         }
       ]
     }

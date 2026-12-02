@@ -4,39 +4,13 @@
   "key_field": "roll_number",
   "neighbourhood": "Griffin",
   "slug": "GRIFFIN",
-  "snapshots": ["2023-11-13", "2025-02-26", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
-      "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
-      "from": [
-        {
-          "area_sqft": 621065,
-          "roll": "09004872500"
-        }
-      ],
-      "to": [
-        {
-          "area_sqft": 21309,
-          "roll": "09010480640"
-        },
-        {
-          "area_sqft": 21309,
-          "roll": "09010480645"
-        },
-        {
-          "area_sqft": 21309,
-          "roll": "09010480650"
-        }
-      ],
-      "confidence": 1
-    },
-    {
       "type": "consolidation",
-      "from_snapshot": "2025-02-26",
+      "from_snapshot": "2025-11-06",
       "to_snapshot": "2026-07-01",
       "from": [
         {
@@ -62,16 +36,30 @@
     }
   ],
   "by_roll": {
-    "09010480640": {
-      "snapshot": "2025-02-26",
+    "09010480635": {
+      "snapshot": "2026-07-01",
       "type": "consolidation",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
-          "roll": "09004872500"
+          "snapshot": "2025-11-06",
+          "roll": "09010480640"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "09010480645"
+        },
+        {
+          "snapshot": "2025-11-06",
+          "roll": "09010480650"
         }
-      ],
+      ]
+    },
+    "09010480640": {
+      "snapshot": "2025-11-06",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
       "successors": [
         {
           "snapshot": "2026-07-01",
@@ -80,15 +68,10 @@
       ]
     },
     "09010480645": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-11-06",
       "type": "consolidation",
       "confidence": 1,
-      "predecessors": [
-        {
-          "snapshot": "2023-11-13",
-          "roll": "09004872500"
-        }
-      ],
+      "predecessors": null,
       "successors": [
         {
           "snapshot": "2026-07-01",
@@ -97,58 +80,14 @@
       ]
     },
     "09010480650": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2025-11-06",
       "type": "consolidation",
-      "confidence": 1,
-      "predecessors": [
-        {
-          "snapshot": "2023-11-13",
-          "roll": "09004872500"
-        }
-      ],
-      "successors": [
-        {
-          "snapshot": "2026-07-01",
-          "roll": "09010480635"
-        }
-      ]
-    },
-    "09004872500": {
-      "snapshot": "2023-11-13",
-      "type": "subdivision",
       "confidence": 1,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
-          "roll": "09010480640"
-        },
-        {
-          "snapshot": "2025-02-26",
-          "roll": "09010480645"
-        },
-        {
-          "snapshot": "2025-02-26",
-          "roll": "09010480650"
-        }
-      ]
-    },
-    "09010480635": {
-      "snapshot": "2026-07-01",
-      "type": "consolidation",
-      "confidence": 1,
-      "predecessors": [
-        {
-          "snapshot": "2025-02-26",
-          "roll": "09010480640"
-        },
-        {
-          "snapshot": "2025-02-26",
-          "roll": "09010480645"
-        },
-        {
-          "snapshot": "2025-02-26",
-          "roll": "09010480650"
+          "snapshot": "2026-07-01",
+          "roll": "09010480635"
         }
       ]
     }

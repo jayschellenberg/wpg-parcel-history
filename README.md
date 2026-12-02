@@ -1,6 +1,6 @@
 # wpg-parcel-history
 
-Status: Maintained | Next: tbd | Blocked: none | Updated: 2026-11-01
+Status: Maintained | Next: tbd | Blocked: none | Updated: 2026-12-02
 
 Per-neighbourhood historical snapshots of **City of Winnipeg** parcels —
 assessment rolls and survey lots — behind the "as-of-date" compare view in
@@ -31,8 +31,11 @@ survey-lineage/<SLUG>.json       survey predecessor/successor      (by id)
 `<snapshot>` is the source-file date `YYYY-MM-DD`. `<SLUG>` is an official
 Winnipeg neighbourhood (e.g. `RIVER-HEIGHTS`).
 
-Snapshots: assessment `2023-11-13` / `2025-02-26` / `2026-06-07`; survey
-`2025-03-14` / `2026-06-07`.
+Snapshots: assessment `2023-11-13` / `2024-03-15` / `2024-12-12` / `2025-04-23` /
+`2025-11-06` / `2026-07-01` / `2026-12-01`; survey `2025-03-14` / `2026-07-01` /
+`2026-12-01`; zoning `2026-07-01` / `2026-12-01`. About two a year: from 2026 the
+July 1 and December 1 captures. `2025-02-26` was retired on 2026-12-02. The four
+2024 and 2025 captures were converted from the City's CSV exports.
 
 ## Not authoritative
 

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "layer": "survey",
+  "key_field": "id",
+  "neighbourhood": "Rossmere-B",
+  "slug": "ROSSMERE-B",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 6175,
+          "survey_id": "246309"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 3638,
+          "survey_id": "658193"
+        },
+        {
+          "area_sqft": 2537,
+          "survey_id": "658192"
+        }
+      ],
+      "confidence": 0.59
+    }
+  ],
+  "by_survey_id": {
+    "658193": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.59,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "246309"
+        }
+      ]
+    },
+    "658192": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.59,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "246309"
+        }
+      ]
+    },
+    "246309": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.59,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658193"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658192"
+        }
+      ]
+    }
+  }
+}

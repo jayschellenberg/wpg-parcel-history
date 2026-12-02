@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "layer": "survey",
+  "key_field": "id",
+  "neighbourhood": "Norwood East",
+  "slug": "NORWOOD-EAST",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 5999,
+          "survey_id": "353049"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 2999,
+          "survey_id": "659550"
+        },
+        {
+          "area_sqft": 2999,
+          "survey_id": "659549"
+        },
+        {
+          "area_sqft": 2999,
+          "survey_id": "659548"
+        }
+      ],
+      "confidence": 0.5
+    }
+  ],
+  "by_survey_id": {
+    "659550": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.5,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "353049"
+        }
+      ]
+    },
+    "659549": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.5,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "353049"
+        }
+      ]
+    },
+    "659548": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.5,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "353049"
+        }
+      ]
+    },
+    "353049": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.5,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659550"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659549"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "659548"
+        }
+      ]
+    }
+  }
+}

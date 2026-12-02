@@ -4,14 +4,14 @@
   "key_field": "roll_number",
   "neighbourhood": "Ebby-Wentworth",
   "slug": "EBBY-WENTWORTH",
-  "snapshots": ["2023-11-13", "2025-02-26", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
       "type": "subdivision",
       "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "to_snapshot": "2024-03-15",
       "from": [
         {
           "area_sqft": 5000,
@@ -33,7 +33,7 @@
   ],
   "by_roll": {
     "12097809760": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": [
@@ -44,7 +44,7 @@
       ]
     },
     "12097809755": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": [
@@ -61,11 +61,11 @@
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "12097809760"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-03-15",
           "roll": "12097809755"
         }
       ]

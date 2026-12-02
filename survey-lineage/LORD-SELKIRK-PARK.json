@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "layer": "survey",
+  "key_field": "id",
+  "neighbourhood": "Lord Selkirk Park",
+  "slug": "LORD-SELKIRK-PARK",
+  "snapshots": ["2025-03-14", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
+  "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
+  "events": [
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 2306,
+          "survey_id": "275876"
+        },
+        {
+          "area_sqft": 509,
+          "survey_id": "275877"
+        },
+        {
+          "area_sqft": 509,
+          "survey_id": "275880"
+        },
+        {
+          "area_sqft": 3396,
+          "survey_id": "275881"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 6720,
+          "survey_id": "658188"
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "type": "consolidation",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 3359,
+          "survey_id": "275866"
+        },
+        {
+          "area_sqft": 3359,
+          "survey_id": "275868"
+        },
+        {
+          "area_sqft": 3360,
+          "survey_id": "275874"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 10078,
+          "survey_id": "658187"
+        }
+      ],
+      "confidence": 1
+    }
+  ],
+  "by_survey_id": {
+    "658188": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "275876"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "275877"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "275880"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "275881"
+        }
+      ]
+    },
+    "275876": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658188"
+        }
+      ]
+    },
+    "275877": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658188"
+        }
+      ]
+    },
+    "275880": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658188"
+        }
+      ]
+    },
+    "275881": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658188"
+        }
+      ]
+    },
+    "658187": {
+      "snapshot": "2026-12-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "275866"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "275868"
+        },
+        {
+          "snapshot": "2026-07-01",
+          "survey_id": "275874"
+        }
+      ]
+    },
+    "275866": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658187"
+        }
+      ]
+    },
+    "275868": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658187"
+        }
+      ]
+    },
+    "275874": {
+      "snapshot": "2026-07-01",
+      "type": "consolidation",
+      "confidence": 1,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "survey_id": "658187"
+        }
+      ]
+    }
+  }
+}

@@ -4,14 +4,14 @@
   "key_field": "roll_number",
   "neighbourhood": "Rossmere-B",
   "slug": "ROSSMERE-B",
-  "snapshots": ["2023-11-13", "2025-02-26", "2026-07-01"],
-  "generated": "2026-07-01T12:45:23-0500",
+  "snapshots": ["2023-11-13", "2024-03-15", "2024-12-12", "2025-04-23", "2025-11-06", "2026-07-01", "2026-12-01"],
+  "generated": "2026-12-02T17:14:45-0500",
   "disclaimer": "Inferred from geometry overlap of public parcel snapshots — NOT authoritative lineage. Verify against registered plans of subdivision / consolidation and certificates of title.",
   "events": [
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 5272,
@@ -32,8 +32,8 @@
     },
     {
       "type": "subdivision",
-      "from_snapshot": "2023-11-13",
-      "to_snapshot": "2025-02-26",
+      "from_snapshot": "2024-03-15",
+      "to_snapshot": "2024-12-12",
       "from": [
         {
           "area_sqft": 6571,
@@ -53,9 +53,9 @@
       "confidence": 0.5
     },
     {
-      "type": "subdivision",
-      "from_snapshot": "2025-02-26",
-      "to_snapshot": "2026-07-01",
+      "type": "replacement",
+      "from_snapshot": "2025-04-23",
+      "to_snapshot": "2025-11-06",
       "from": [
         {
           "area_sqft": 26574,
@@ -64,186 +64,170 @@
       ],
       "to": [
         {
-          "area_sqft": 7389,
-          "roll": "02062808295"
-        },
-        {
-          "area_sqft": 4783,
-          "roll": "02062808300"
-        },
-        {
-          "area_sqft": 4784,
-          "roll": "02062808305"
-        },
-        {
           "area_sqft": 4784,
           "roll": "02062808310"
-        },
-        {
-          "area_sqft": 4785,
-          "roll": "02062808315"
         }
       ],
       "confidence": 1
+    },
+    {
+      "type": "subdivision",
+      "from_snapshot": "2026-07-01",
+      "to_snapshot": "2026-12-01",
+      "from": [
+        {
+          "area_sqft": 4990,
+          "roll": "02021085000"
+        }
+      ],
+      "to": [
+        {
+          "area_sqft": 2495,
+          "roll": "02062808345"
+        },
+        {
+          "area_sqft": 2495,
+          "roll": "02062808350"
+        }
+      ],
+      "confidence": 0.5
     }
   ],
   "by_roll": {
     "02062808085": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "02020635000"
         }
       ]
     },
     "02062808090": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "02020635000"
         }
       ]
     },
     "02020635000": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "02062808085"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "02062808090"
         }
       ]
     },
     "02062808095": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "02021535000"
         }
       ]
     },
     "02062808100": {
-      "snapshot": "2025-02-26",
+      "snapshot": "2024-12-12",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": [
         {
-          "snapshot": "2023-11-13",
+          "snapshot": "2024-03-15",
           "roll": "02021535000"
         }
       ]
     },
     "02021535000": {
-      "snapshot": "2023-11-13",
+      "snapshot": "2024-03-15",
       "type": "subdivision",
       "confidence": 0.5,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "02062808095"
         },
         {
-          "snapshot": "2025-02-26",
+          "snapshot": "2024-12-12",
           "roll": "02062808100"
         }
       ]
     },
-    "02062808295": {
-      "snapshot": "2026-07-01",
-      "type": "subdivision",
-      "confidence": 1,
-      "predecessors": [
-        {
-          "snapshot": "2025-02-26",
-          "roll": "02011374000"
-        }
-      ]
-    },
-    "02062808300": {
-      "snapshot": "2026-07-01",
-      "type": "subdivision",
-      "confidence": 1,
-      "predecessors": [
-        {
-          "snapshot": "2025-02-26",
-          "roll": "02011374000"
-        }
-      ]
-    },
-    "02062808305": {
-      "snapshot": "2026-07-01",
-      "type": "subdivision",
-      "confidence": 1,
-      "predecessors": [
-        {
-          "snapshot": "2025-02-26",
-          "roll": "02011374000"
-        }
-      ]
-    },
     "02062808310": {
-      "snapshot": "2026-07-01",
-      "type": "subdivision",
+      "snapshot": "2025-11-06",
+      "type": "replacement",
       "confidence": 1,
       "predecessors": [
         {
-          "snapshot": "2025-02-26",
-          "roll": "02011374000"
-        }
-      ]
-    },
-    "02062808315": {
-      "snapshot": "2026-07-01",
-      "type": "subdivision",
-      "confidence": 1,
-      "predecessors": [
-        {
-          "snapshot": "2025-02-26",
+          "snapshot": "2025-04-23",
           "roll": "02011374000"
         }
       ]
     },
     "02011374000": {
-      "snapshot": "2025-02-26",
-      "type": "subdivision",
+      "snapshot": "2025-04-23",
+      "type": "replacement",
       "confidence": 1,
       "predecessors": null,
       "successors": [
         {
-          "snapshot": "2026-07-01",
-          "roll": "02062808295"
-        },
-        {
-          "snapshot": "2026-07-01",
-          "roll": "02062808300"
-        },
-        {
-          "snapshot": "2026-07-01",
-          "roll": "02062808305"
-        },
-        {
-          "snapshot": "2026-07-01",
+          "snapshot": "2025-11-06",
           "roll": "02062808310"
-        },
+        }
+      ]
+    },
+    "02062808345": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.5,
+      "predecessors": [
         {
           "snapshot": "2026-07-01",
-          "roll": "02062808315"
+          "roll": "02021085000"
+        }
+      ]
+    },
+    "02062808350": {
+      "snapshot": "2026-12-01",
+      "type": "subdivision",
+      "confidence": 0.5,
+      "predecessors": [
+        {
+          "snapshot": "2026-07-01",
+          "roll": "02021085000"
+        }
+      ]
+    },
+    "02021085000": {
+      "snapshot": "2026-07-01",
+      "type": "subdivision",
+      "confidence": 0.5,
+      "predecessors": null,
+      "successors": [
+        {
+          "snapshot": "2026-12-01",
+          "roll": "02062808345"
+        },
+        {
+          "snapshot": "2026-12-01",
+          "roll": "02062808350"
         }
       ]
     }
