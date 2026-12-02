@@ -33,8 +33,8 @@ Winnipeg neighbourhood (e.g. `RIVER-HEIGHTS`).
 
 Snapshots: assessment `2023-11-13` / `2024-03-15` / `2024-12-12` / `2025-04-23` /
 `2025-11-06` / `2026-07-01` / `2026-12-01`; survey `2025-03-14` / `2026-07-01` /
-`2026-12-01`; zoning `2026-07-01` / `2026-12-01`. About two a year: from 2026 the
-July 1 and December 1 captures. `2025-02-26` was retired on 2026-12-02. The four
+`2026-12-01`; zoning `2026-07-01` / `2026-12-01`. About two a year: from 2027 the
+January 1 and July 1 captures. `2025-02-26` was retired on 2026-12-02. The four
 2024 and 2025 captures were converted from the City's CSV exports.
 
 ## Not authoritative
